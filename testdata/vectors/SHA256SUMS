@@ -4,3 +4,4 @@
 a988e202fd0431df6e220b66c587d2f4a87da9087cc67f33eaba90ba8efa2bdf  driver-vectors/v1.json
 c4ab92f3178de58a77c68fa34aac824493b265dd3d4773b04c5a3a5a53df8926  bson-vectors/v1.json
 d484de92cb4cebadcfb3a28a89b8f82fbce04208cffb9486e268499a4f287ecf  ../../scripts/lint-tool.sh
+e2a233b0061990307256c99494b1552d19dcdec4270aea9c7139e8da22aa03da  driver-vectors/ring-routing.json

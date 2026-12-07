@@ -997,7 +997,7 @@
       "group": "decode",
       "kind": "decode",
       "status": "frozen",
-      "notes": "Reason 8: here, a cluster node that has not received its user configuration. Not a credential failure; retry on another node or after a short wait. Message of server/authconfig.go:Server.authConfigUnavailableReason.",
+      "notes": "Reason 8: the server could not check the login, here a cluster node that has not received its user configuration. Not a credential failure; retry on another node or after a short wait. A member that is behind on the cluster's user changes answers with this reason and the message of server/auth_users_current.go:usersCurrentRefusal.",
       "frame_hex": "019300000003766563746f722d69642d7631000023288200000010726561736f6e0008000000026d657373616765006400000074686973206e6f646520686173206e6f206175746820636f6e666967207965743b2069742069732077616974696e6720666f722074686520636c7573746572206d617374657220746f2073656e6420697420e280942072657472792073686f72746c790000",
       "expect": {
         "result": "auth_fail",

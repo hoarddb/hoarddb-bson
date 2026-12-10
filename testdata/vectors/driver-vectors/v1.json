@@ -7398,7 +7398,7 @@
       "group": "ring",
       "kind": "exchange",
       "status": "frozen",
-      "notes": "replace_node takes node_id and data_addr, the member's own address, and gives a down or dead member's identity back to the node that lost its data there (BUG-0870). accept_loss is absent unless the operator accepts losing the pairs only that member held.",
+      "notes": "replace_node takes node_id and data_addr, the member's own address, and gives a down or dead member's identity back to the node that lost its data there. accept_loss is absent unless the operator accepts losing the pairs only that member held.",
       "topology": "static",
       "replay": false,
       "request": {

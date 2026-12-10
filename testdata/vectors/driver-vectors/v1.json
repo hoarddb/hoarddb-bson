@@ -3217,6 +3217,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -3228,7 +3230,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -3306,6 +3310,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -3317,7 +3323,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -3428,6 +3436,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -3439,7 +3449,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -3514,7 +3526,7 @@
       "group": "ring",
       "kind": "exchange",
       "status": "frozen",
-      "notes": "drop_bucket takes database and bucket and replies with the bucket_id and state \"dropping\" as soon as the bucket is fenced: it stops answering at once, its documents are deleted in the background and the name is free when they are gone.",
+      "notes": "drop_bucket takes database, bucket and confirm, which repeats the bucket's name byte for byte, and replies with the bucket_id and state \"dropping\" as soon as the bucket is fenced: it stops answering at once, its documents are deleted in the background and the name is free when they are gone.",
       "topology": "static",
       "replay": false,
       "request": {
@@ -3524,9 +3536,10 @@
         "payload_json": {
           "cmd": "drop_bucket",
           "database": "app",
-          "bucket": "User"
+          "bucket": "User",
+          "confirm": "User"
         },
-        "payload_hex": "3d00000002636d64000c00000064726f705f6275636b657400026461746162617365000400000061707000026275636b65740005000000557365720000",
+        "payload_hex": "4f00000002636d64000c00000064726f705f6275636b657400026461746162617365000400000061707000026275636b65740005000000557365720002636f6e6669726d0005000000557365720000",
         "allowed_fields": [
           "cmd",
           "database",
@@ -3541,6 +3554,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -3552,7 +3567,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -3608,9 +3625,10 @@
         "payload_json": {
           "cmd": "drop_bucket",
           "database": "app",
-          "bucket": "User"
+          "bucket": "User",
+          "confirm": "User"
         },
-        "payload_hex": "3d00000002636d64000c00000064726f705f6275636b657400026461746162617365000400000061707000026275636b65740005000000557365720000",
+        "payload_hex": "4f00000002636d64000c00000064726f705f6275636b657400026461746162617365000400000061707000026275636b65740005000000557365720002636f6e6669726d0005000000557365720000",
         "allowed_fields": [
           "cmd",
           "database",
@@ -3625,6 +3643,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -3636,7 +3656,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -3706,6 +3728,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -3717,7 +3741,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -3782,6 +3808,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -3793,7 +3821,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "refuse": {
@@ -3840,6 +3870,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -3851,7 +3883,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "refuse": {
@@ -3894,6 +3928,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -3905,7 +3941,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -3967,6 +4005,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -3978,7 +4018,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "refuse": {
@@ -4019,6 +4061,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -4030,7 +4074,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "refuse": {
@@ -4073,6 +4119,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -4084,7 +4132,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "refuse": {
@@ -4124,6 +4174,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -4135,7 +4187,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "refuse": {
@@ -4171,6 +4225,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -4182,7 +4238,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "refuse": {
@@ -5869,6 +5927,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -5880,7 +5940,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -5993,6 +6055,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -6004,7 +6068,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -6114,6 +6180,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -6125,7 +6193,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -6195,6 +6265,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -6206,7 +6278,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -6277,6 +6351,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -6288,7 +6364,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -6358,6 +6436,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -6369,7 +6449,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -6434,6 +6516,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -6445,7 +6529,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -6510,6 +6596,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -6521,7 +6609,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -6586,6 +6676,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -6597,7 +6689,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -6659,6 +6753,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -6670,7 +6766,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "refuse": {
@@ -6713,6 +6811,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -6724,7 +6824,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "refuse": {
@@ -6767,6 +6869,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -6778,7 +6882,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "refuse": {
@@ -6820,6 +6926,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -6831,7 +6939,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "refuse": {
@@ -6937,6 +7047,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -6948,7 +7060,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -7010,6 +7124,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -7021,7 +7137,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -7081,6 +7199,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -7092,7 +7212,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -7152,6 +7274,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -7163,7 +7287,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -7197,7 +7323,7 @@
       "group": "ring",
       "kind": "exchange",
       "status": "frozen",
-      "notes": "remove_node takes node_id only; the member must be down or dead.",
+      "notes": "remove_node takes node_id and, optionally, accept_loss; the member must be down or dead. accept_loss is absent unless the operator accepts losing the pairs only that member held.",
       "topology": "static",
       "replay": false,
       "request": {
@@ -7223,6 +7349,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -7234,7 +7362,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -7295,6 +7425,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -7306,7 +7438,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -7368,6 +7502,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -7379,7 +7515,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -7440,6 +7578,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -7451,7 +7591,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -7514,6 +7656,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -7525,7 +7669,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -7587,6 +7733,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -7598,7 +7746,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "refuse": {
@@ -7639,6 +7789,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -7650,7 +7802,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "refuse": {
@@ -7691,6 +7845,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -7702,7 +7858,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "refuse": {
@@ -7744,6 +7902,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -7755,7 +7915,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "refuse": {
@@ -7797,6 +7959,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -7808,7 +7972,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "refuse": {
@@ -7850,6 +8016,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -7861,7 +8029,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "refuse": {
@@ -7875,7 +8045,7 @@
       "group": "ring",
       "kind": "refuse",
       "status": "frozen",
-      "notes": "Only replace_node takes accept_loss.",
+      "notes": "Only replace_node and remove_node take accept_loss.",
       "topology": "static",
       "replay": false,
       "request": {
@@ -7903,6 +8073,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -7914,7 +8086,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "refuse": {
@@ -8632,6 +8806,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -8643,7 +8819,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -10159,6 +10337,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -10170,7 +10350,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -10267,6 +10449,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -10278,7 +10462,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -10349,6 +10535,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -10360,7 +10548,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -10428,6 +10618,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -10439,7 +10631,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -10509,6 +10703,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -10520,7 +10716,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -10589,6 +10787,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -10600,7 +10800,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -10669,6 +10871,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -10680,7 +10884,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -10746,6 +10952,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -10757,7 +10965,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -10871,6 +11081,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -10882,7 +11094,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -11008,6 +11222,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -11019,7 +11235,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -11085,6 +11303,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -11096,7 +11316,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -11158,6 +11380,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -11169,7 +11393,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -11231,6 +11457,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -11242,7 +11470,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -11303,6 +11533,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -11314,7 +11546,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -11376,6 +11610,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -11387,7 +11623,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -11485,6 +11723,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -11496,7 +11736,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "refuse": {
@@ -11576,6 +11818,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -11587,7 +11831,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "refuse": {
@@ -11666,6 +11912,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -11677,7 +11925,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "refuse": {
@@ -11717,6 +11967,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -11728,7 +11980,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "refuse": {
@@ -11769,6 +12023,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -11780,7 +12036,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "refuse": {
@@ -11820,6 +12078,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -11831,7 +12091,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "refuse": {
@@ -11966,6 +12228,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -11977,7 +12241,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -12050,6 +12316,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -12061,7 +12329,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -12127,6 +12397,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -12138,7 +12410,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -12204,6 +12478,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -12215,7 +12491,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -12280,6 +12558,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -12291,7 +12571,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -12353,6 +12635,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -12364,7 +12648,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "refuse": {
@@ -12407,6 +12693,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -12418,7 +12706,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "refuse": {
@@ -12457,6 +12747,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -12468,7 +12760,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -12600,6 +12894,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -12611,7 +12907,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -12742,6 +13040,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -12753,7 +13053,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -12873,6 +13175,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -12884,7 +13188,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -13843,14 +14149,14 @@
       "group": "ring",
       "kind": "exchange",
       "status": "frozen",
-      "notes": "An update's field entry is the operator code, the 2-byte field id, a 4-byte value length and the value, one entry per field id in request order. The codes are 0x01 set (a typed value), 0x02 unset (the value is BSON null), 0x03 inc, 0x04 mul, 0x05 push and 0x06 add to set (an array), 0x07 min and 0x08 max, and 0x09 rename, whose value is the 2-byte target field id and no type byte. The reply is the ordinary write acknowledgement.",
+      "notes": "An update's field entry is the operator code, the 2-byte field id, a 4-byte value length and the value, one entry per field id in request order. The codes are 0x01 set (a typed value), 0x02 unset (it names the field and carries nothing, so its length is zero), 0x03 inc, 0x04 mul, 0x05 push and 0x06 add to set (an array), 0x07 min and 0x08 max, and 0x09 rename, whose value is the 2-byte target field id and no type byte. The reply is the ordinary write acknowledgement.",
       "topology": "static",
       "replay": false,
       "request": {
         "opcode": 220,
         "opcode_name": "RING_KEYED",
         "request_id_hex": "766563746f722d69642d76310000246a",
-        "payload_hex": "0000000000000004000000000000000900001388021f4a2c9b7de3001500000000000000010000000000000001000000000000000000000000000000005061646100000009020002000000010a0300030000000510020000000400040000000510030000000500050000000f040e000000023000020000006300000600060000000f040e0000000230000200000064000007000700000005100100000008000800000005100900000009000900000002000a01000a0000000d0208000000736869707065640000",
+        "payload_hex": "0000000000000004000000000000000900001388021f4a2c9b7de3001500000000000000010000000000000001000000000000000000000000000000005061646100000009020002000000000300030000000510020000000400040000000510030000000500050000000f040e000000023000020000006300000600060000000f040e0000000230000200000064000007000700000005100100000008000800000005100900000009000900000002000a01000a0000000d0208000000736869707065640000",
         "allowed_fields": []
       },
       "response": {
@@ -14501,6 +14807,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -14512,7 +14820,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -14600,6 +14910,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -14611,7 +14923,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -14708,6 +15022,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -14719,7 +15035,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -14803,6 +15121,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -14814,7 +15134,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -15346,6 +15668,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -15357,7 +15681,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -15615,6 +15941,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -15626,7 +15954,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -15689,6 +16019,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -15700,7 +16032,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -15763,6 +16097,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -15774,7 +16110,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -15986,6 +16324,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -15997,7 +16337,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -16066,6 +16408,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -16077,7 +16421,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -16146,6 +16492,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -16157,7 +16505,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -16220,6 +16570,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -16231,7 +16583,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -16381,6 +16735,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -16392,7 +16748,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -16455,6 +16813,8 @@
           "anyway",
           "limit",
           "cursor",
+          "confirm",
+          "expect_bucket_id",
           "node_id",
           "data_addr",
           "witness",
@@ -16466,7 +16826,9 @@
           "enabled",
           "role",
           "db",
-          "key_id"
+          "key_id",
+          "to",
+          "durability"
         ]
       },
       "response": {
@@ -17079,6 +17441,2808 @@
         "vary": [],
         "additive_fields": [],
         "absent_fields": []
+      }
+    },
+    {
+      "name": "ring admin: remove_node accepting the loss",
+      "group": "ring",
+      "kind": "exchange",
+      "status": "frozen",
+      "notes": "accept_loss is written only when true: the CLI's --accept-loss. The leader then removes a member that held the only copy of some pairs, and those documents are lost.",
+      "topology": "static",
+      "replay": false,
+      "request": {
+        "opcode": 221,
+        "opcode_name": "RING_ADMIN",
+        "request_id_hex": "766563746f722d69642d7631000024c6",
+        "payload_json": {
+          "cmd": "remove_node",
+          "node_id": "node-b",
+          "accept_loss": true
+        },
+        "payload_hex": "3c00000002636d64000c00000072656d6f76655f6e6f646500026e6f64655f696400070000006e6f64652d6200086163636570745f6c6f7373000100",
+        "allowed_fields": [
+          "cmd",
+          "database",
+          "name",
+          "bucket",
+          "rf",
+          "fields",
+          "aggregates",
+          "add",
+          "drop",
+          "slot",
+          "anyway",
+          "limit",
+          "cursor",
+          "confirm",
+          "expect_bucket_id",
+          "node_id",
+          "data_addr",
+          "witness",
+          "accept_loss",
+          "expect_seq",
+          "expect_drop_seq",
+          "roles",
+          "credential",
+          "enabled",
+          "role",
+          "db",
+          "key_id",
+          "to",
+          "durability"
+        ]
+      },
+      "response": {
+        "opcode": 223,
+        "opcode_name": "RING_REPLY",
+        "request_id_hex": "766563746f722d69642d7631000024c6",
+        "payload_hex": "7d00000002636d64000c00000072656d6f76655f6e6f6465001265706f63680002000000000000001273746174655f73657100090000000000000002726573756c7400350000006e6f64652d62207761732072656d6f7665642c20616363657074696e6720746865206c6f7373206f6620323733312070616972730000",
+        "payload_json": {
+          "cmd": "remove_node",
+          "epoch": {
+            "$numberLong": "2"
+          },
+          "state_seq": {
+            "$numberLong": "9"
+          },
+          "result": "node-b was removed, accepting the loss of 2731 pairs"
+        },
+        "fields": [
+          "cmd",
+          "epoch",
+          "state_seq",
+          "result"
+        ],
+        "vary": [],
+        "additive_fields": [],
+        "absent_fields": []
+      }
+    },
+    {
+      "name": "ring admin: upgrade status",
+      "group": "ring",
+      "kind": "exchange",
+      "status": "frozen",
+      "notes": "upgrade_status takes no member besides cmd and asks every member of the cluster what it can run, now. The reply is cluster_version, next_version (the highest version a member that answered can run, left out when it is not above cluster_version), common_version (the lowest version every member can run, left out unless every member answered), omitted (rows left out of members), ready and total (the members that can run next_version, and all members, the omitted ones included) and members, at most 64, the not-ready rows first. A member that did not answer has an empty build and min and max of 0, and says why in reason. Every row member is always written.",
+      "topology": "static",
+      "replay": false,
+      "request": {
+        "opcode": 221,
+        "opcode_name": "RING_ADMIN",
+        "request_id_hex": "766563746f722d69642d7631000024c8",
+        "payload_json": {
+          "cmd": "upgrade_status"
+        },
+        "payload_hex": "1d00000002636d64000f000000757067726164655f7374617475730000",
+        "allowed_fields": [
+          "cmd",
+          "database",
+          "name",
+          "bucket",
+          "rf",
+          "fields",
+          "aggregates",
+          "add",
+          "drop",
+          "slot",
+          "anyway",
+          "limit",
+          "cursor",
+          "confirm",
+          "expect_bucket_id",
+          "node_id",
+          "data_addr",
+          "witness",
+          "accept_loss",
+          "expect_seq",
+          "expect_drop_seq",
+          "roles",
+          "credential",
+          "enabled",
+          "role",
+          "db",
+          "key_id",
+          "to",
+          "durability"
+        ]
+      },
+      "response": {
+        "opcode": 223,
+        "opcode_name": "RING_REPLY",
+        "request_id_hex": "766563746f722d69642d7631000024c8",
+        "payload_hex": "f801000002636d64000f000000757067726164655f7374617475730010636c75737465725f76657273696f6e0007000000106e6578745f76657273696f6e0008000000106f6d69747465640000000000107265616479000200000010746f74616c0004000000046d656d62657273008801000003300066000000026e6f64655f696400070000006e6f64652d6300026275696c640006000000312e332e3400106d696e0007000000106d61780007000000087265616479000002726561736f6e001600000072756e732076657273696f6e7320757020746f203700000331006f000000026e6f64655f696400070000006e6f64652d6400026275696c64000100000000106d696e0000000000106d61780000000000087265616479000002726561736f6e0024000000646964206e6f7420616e737765722028636f6e6e656374696f6e207265667573656429000003320051000000026e6f64655f696400070000006e6f64652d6100026275696c640006000000312e342e3000106d696e0007000000106d61780008000000087265616479000102726561736f6e0001000000000003330051000000026e6f64655f696400070000006e6f64652d6200026275696c640006000000312e342e3000106d696e0007000000106d61780008000000087265616479000102726561736f6e000100000000000000",
+        "payload_json": {
+          "cmd": "upgrade_status",
+          "cluster_version": {
+            "$numberInt": "7"
+          },
+          "next_version": {
+            "$numberInt": "8"
+          },
+          "omitted": {
+            "$numberInt": "0"
+          },
+          "ready": {
+            "$numberInt": "2"
+          },
+          "total": {
+            "$numberInt": "4"
+          },
+          "members": [
+            {
+              "node_id": "node-c",
+              "build": "1.3.4",
+              "min": {
+                "$numberInt": "7"
+              },
+              "max": {
+                "$numberInt": "7"
+              },
+              "ready": false,
+              "reason": "runs versions up to 7"
+            },
+            {
+              "node_id": "node-d",
+              "build": "",
+              "min": {
+                "$numberInt": "0"
+              },
+              "max": {
+                "$numberInt": "0"
+              },
+              "ready": false,
+              "reason": "did not answer (connection refused)"
+            },
+            {
+              "node_id": "node-a",
+              "build": "1.4.0",
+              "min": {
+                "$numberInt": "7"
+              },
+              "max": {
+                "$numberInt": "8"
+              },
+              "ready": true,
+              "reason": ""
+            },
+            {
+              "node_id": "node-b",
+              "build": "1.4.0",
+              "min": {
+                "$numberInt": "7"
+              },
+              "max": {
+                "$numberInt": "8"
+              },
+              "ready": true,
+              "reason": ""
+            }
+          ]
+        },
+        "fields": [
+          "cmd",
+          "cluster_version",
+          "next_version",
+          "common_version",
+          "omitted",
+          "ready",
+          "total",
+          "members[].node_id",
+          "members[].build",
+          "members[].min",
+          "members[].max",
+          "members[].ready",
+          "members[].reason"
+        ],
+        "vary": [],
+        "additive_fields": [],
+        "absent_fields": []
+      }
+    },
+    {
+      "name": "ring admin: upgrade status with a version every member can run",
+      "group": "ring",
+      "kind": "exchange",
+      "status": "frozen",
+      "notes": "common_version is written when every member answered and its lowest top version is above the cluster version: here node-a can run 9 and the others 8, so next_version is 9 and 8 is what a finalize can reach now. omitted counts the rows left out of a cluster of more than 64 members.",
+      "topology": "static",
+      "replay": false,
+      "request": {
+        "opcode": 221,
+        "opcode_name": "RING_ADMIN",
+        "request_id_hex": "766563746f722d69642d7631000024ca",
+        "payload_json": {
+          "cmd": "upgrade_status"
+        },
+        "payload_hex": "1d00000002636d64000f000000757067726164655f7374617475730000",
+        "allowed_fields": [
+          "cmd",
+          "database",
+          "name",
+          "bucket",
+          "rf",
+          "fields",
+          "aggregates",
+          "add",
+          "drop",
+          "slot",
+          "anyway",
+          "limit",
+          "cursor",
+          "confirm",
+          "expect_bucket_id",
+          "node_id",
+          "data_addr",
+          "witness",
+          "accept_loss",
+          "expect_seq",
+          "expect_drop_seq",
+          "roles",
+          "credential",
+          "enabled",
+          "role",
+          "db",
+          "key_id",
+          "to",
+          "durability"
+        ]
+      },
+      "response": {
+        "opcode": 223,
+        "opcode_name": "RING_REPLY",
+        "request_id_hex": "766563746f722d69642d7631000024ca",
+        "payload_hex": "af01000002636d64000f000000757067726164655f7374617475730010636c75737465725f76657273696f6e0007000000106e6578745f76657273696f6e000900000010636f6d6d6f6e5f76657273696f6e0008000000106f6d69747465640000000000107265616479000100000010746f74616c0003000000046d656d62657273002b01000003300066000000026e6f64655f696400070000006e6f64652d6200026275696c640006000000312e342e3000106d696e0007000000106d61780008000000087265616479000002726561736f6e001600000072756e732076657273696f6e7320757020746f2038000003310066000000026e6f64655f696400070000006e6f64652d6300026275696c640006000000312e342e3000106d696e0007000000106d61780008000000087265616479000002726561736f6e001600000072756e732076657273696f6e7320757020746f2038000003320051000000026e6f64655f696400070000006e6f64652d6100026275696c640006000000312e352e3000106d696e0007000000106d61780009000000087265616479000102726561736f6e000100000000000000",
+        "payload_json": {
+          "cmd": "upgrade_status",
+          "cluster_version": {
+            "$numberInt": "7"
+          },
+          "next_version": {
+            "$numberInt": "9"
+          },
+          "common_version": {
+            "$numberInt": "8"
+          },
+          "omitted": {
+            "$numberInt": "0"
+          },
+          "ready": {
+            "$numberInt": "1"
+          },
+          "total": {
+            "$numberInt": "3"
+          },
+          "members": [
+            {
+              "node_id": "node-b",
+              "build": "1.4.0",
+              "min": {
+                "$numberInt": "7"
+              },
+              "max": {
+                "$numberInt": "8"
+              },
+              "ready": false,
+              "reason": "runs versions up to 8"
+            },
+            {
+              "node_id": "node-c",
+              "build": "1.4.0",
+              "min": {
+                "$numberInt": "7"
+              },
+              "max": {
+                "$numberInt": "8"
+              },
+              "ready": false,
+              "reason": "runs versions up to 8"
+            },
+            {
+              "node_id": "node-a",
+              "build": "1.5.0",
+              "min": {
+                "$numberInt": "7"
+              },
+              "max": {
+                "$numberInt": "9"
+              },
+              "ready": true,
+              "reason": ""
+            }
+          ]
+        },
+        "fields": [
+          "cmd",
+          "cluster_version",
+          "next_version",
+          "common_version",
+          "omitted",
+          "ready",
+          "total",
+          "members[].node_id",
+          "members[].build",
+          "members[].min",
+          "members[].max",
+          "members[].ready",
+          "members[].reason"
+        ],
+        "vary": [],
+        "additive_fields": [],
+        "absent_fields": []
+      }
+    },
+    {
+      "name": "ring admin: finalize",
+      "group": "ring",
+      "kind": "exchange",
+      "status": "frozen",
+      "notes": "finalize takes to, the cluster version to move to (an int32, 1 to 255, required), and moves the cluster there once every member can run it. It cannot be undone and needs the root role. The reply is the membership reply: epoch and state_seq of the commit and one line to print. A finalize that is repeated after it committed is refused with the text of 'the cluster already runs version 8'.",
+      "topology": "static",
+      "replay": false,
+      "request": {
+        "opcode": 221,
+        "opcode_name": "RING_ADMIN",
+        "request_id_hex": "766563746f722d69642d7631000024cc",
+        "payload_json": {
+          "cmd": "finalize",
+          "to": {
+            "$numberInt": "8"
+          }
+        },
+        "payload_hex": "1f00000002636d64000900000066696e616c697a650010746f000800000000",
+        "allowed_fields": [
+          "cmd",
+          "database",
+          "name",
+          "bucket",
+          "rf",
+          "fields",
+          "aggregates",
+          "add",
+          "drop",
+          "slot",
+          "anyway",
+          "limit",
+          "cursor",
+          "confirm",
+          "expect_bucket_id",
+          "node_id",
+          "data_addr",
+          "witness",
+          "accept_loss",
+          "expect_seq",
+          "expect_drop_seq",
+          "roles",
+          "credential",
+          "enabled",
+          "role",
+          "db",
+          "key_id",
+          "to",
+          "durability"
+        ]
+      },
+      "response": {
+        "opcode": 223,
+        "opcode_name": "RING_REPLY",
+        "request_id_hex": "766563746f722d69642d7631000024cc",
+        "payload_hex": "d000000002636d64000900000066696e616c697a65001265706f63680002000000000000001273746174655f73657100280000000000000002726573756c74008b00000074686520636c7573746572206e6f772072756e732076657273696f6e20382e204665617475726573206f662076657273696f6e203820617265206f6e2c20616e642061206d656d626572206f6e2061206275696c6420746861742063616e6e6f742072756e2069742069732072656675736564206279206576657279206f74686572206d656d6265722e0000",
+        "payload_json": {
+          "cmd": "finalize",
+          "epoch": {
+            "$numberLong": "2"
+          },
+          "state_seq": {
+            "$numberLong": "40"
+          },
+          "result": "the cluster now runs version 8. Features of version 8 are on, and a member on a build that cannot run it is refused by every other member."
+        },
+        "fields": [
+          "cmd",
+          "epoch",
+          "state_seq",
+          "result"
+        ],
+        "vary": [],
+        "additive_fields": [],
+        "absent_fields": []
+      }
+    },
+    {
+      "name": "ring admin: finalize while a member cannot run the version",
+      "group": "ring",
+      "kind": "exchange",
+      "status": "frozen",
+      "notes": "CLUSTER_MISMATCH (0x1E, exit 8): a member answered with a range that does not hold the target. The text names the member, its build and its versions, and the upgrade to run. Nothing was committed.",
+      "topology": "static",
+      "replay": false,
+      "request": {
+        "opcode": 221,
+        "opcode_name": "RING_ADMIN",
+        "request_id_hex": "766563746f722d69642d7631000024ce",
+        "payload_json": {
+          "cmd": "finalize",
+          "to": {
+            "$numberInt": "8"
+          }
+        },
+        "payload_hex": "1f00000002636d64000900000066696e616c697a650010746f000800000000",
+        "allowed_fields": [
+          "cmd",
+          "database",
+          "name",
+          "bucket",
+          "rf",
+          "fields",
+          "aggregates",
+          "add",
+          "drop",
+          "slot",
+          "anyway",
+          "limit",
+          "cursor",
+          "confirm",
+          "expect_bucket_id",
+          "node_id",
+          "data_addr",
+          "witness",
+          "accept_loss",
+          "expect_seq",
+          "expect_drop_seq",
+          "roles",
+          "credential",
+          "enabled",
+          "role",
+          "db",
+          "key_id",
+          "to",
+          "durability"
+        ]
+      },
+      "response": {
+        "opcode": 162,
+        "opcode_name": "ERROR",
+        "request_id_hex": "766563746f722d69642d7631000024ce",
+        "payload_hex": "2a01000010636f6465001e000000026d657373616765000e01000063616e6e6f742066696e616c697a6520746f2076657273696f6e20383a206e6f6465206e6f64652d622072756e73206275696c6420312e332e342c20776869636820737570706f72747320636c75737465722076657273696f6e73203720746f20372e2055706772616465206e6f64652d6220746f2061206275696c642077686f73652073746174655f72616e676520696e636c7564657320382028686f61726464622d736572766572202d76206f6e206974207072696e74732073746174655f72616e6765292c207468656e2072756e202766696e616c697a6520746f20382720616761696e2e2027737461747573207570677261646527206c69737473206576657279206d656d6265722e0000",
+        "payload_json": {
+          "code": {
+            "$numberInt": "30"
+          },
+          "message": "cannot finalize to version 8: node node-b runs build 1.3.4, which supports cluster versions 7 to 7. Upgrade node-b to a build whose state_range includes 8 (hoarddb-server -v on it prints state_range), then run 'finalize to 8' again. 'status upgrade' lists every member."
+        },
+        "fields": [
+          "code",
+          "message",
+          "detail"
+        ],
+        "vary": [],
+        "additive_fields": [],
+        "absent_fields": []
+      },
+      "error": {
+        "code": 30,
+        "name": "CLUSTER_MISMATCH",
+        "message_contains": [
+          "node-b",
+          "finalize to 8"
+        ]
+      }
+    },
+    {
+      "name": "ring admin: finalize while a member does not answer",
+      "group": "ring",
+      "kind": "exchange",
+      "status": "frozen",
+      "notes": "UNAVAILABLE (0x06, exit 8): a member that did not answer blocks a finalize, because the cluster cannot tell whether it can run the version. The text names the member and 'replace-node' for one that is gone for good. Nothing was committed.",
+      "topology": "static",
+      "replay": false,
+      "request": {
+        "opcode": 221,
+        "opcode_name": "RING_ADMIN",
+        "request_id_hex": "766563746f722d69642d7631000024d0",
+        "payload_json": {
+          "cmd": "finalize",
+          "to": {
+            "$numberInt": "8"
+          }
+        },
+        "payload_hex": "1f00000002636d64000900000066696e616c697a650010746f000800000000",
+        "allowed_fields": [
+          "cmd",
+          "database",
+          "name",
+          "bucket",
+          "rf",
+          "fields",
+          "aggregates",
+          "add",
+          "drop",
+          "slot",
+          "anyway",
+          "limit",
+          "cursor",
+          "confirm",
+          "expect_bucket_id",
+          "node_id",
+          "data_addr",
+          "witness",
+          "accept_loss",
+          "expect_seq",
+          "expect_drop_seq",
+          "roles",
+          "credential",
+          "enabled",
+          "role",
+          "db",
+          "key_id",
+          "to",
+          "durability"
+        ]
+      },
+      "response": {
+        "opcode": 162,
+        "opcode_name": "ERROR",
+        "request_id_hex": "766563746f722d69642d7631000024d0",
+        "payload_hex": "bd01000010636f64650006000000026d65737361676500a101000063616e6e6f742066696e616c697a6520746f2076657273696f6e20383a206e6f6465206e6f64652d6220646964206e6f7420616e737765722028636f6e6e656374696f6e2072656675736564292c20736f2074686520636c75737465722063616e6e6f742074656c6c20776865746865722069742063616e2072756e2076657273696f6e20382c20616e64206f6e63652074686520636c7573746572206d6f7665732061206e6f646520746861742063616e6e6f742069732072656675736564206279206576657279206d656d6265722e205374617274206e6f64652d62206f722066697820746865206e6574776f726b20746f2069742c20636865636b206974207769746820277374617475732075706772616465272c207468656e2072756e202766696e616c697a6520746f20382720616761696e2e20496620697420697320676f6e6520666f7220676f6f642c206272696e67206974206261636b20756e64657220697473206f776e206964207769746820277265706c6163652d6e6f6465206e6f64652d62202d2d77697468206e6f64652d62403c616464723e272e0000",
+        "payload_json": {
+          "code": {
+            "$numberInt": "6"
+          },
+          "message": "cannot finalize to version 8: node node-b did not answer (connection refused), so the cluster cannot tell whether it can run version 8, and once the cluster moves a node that cannot is refused by every member. Start node-b or fix the network to it, check it with 'status upgrade', then run 'finalize to 8' again. If it is gone for good, bring it back under its own id with 'replace-node node-b --with node-b@<addr>'."
+        },
+        "fields": [
+          "code",
+          "message",
+          "detail"
+        ],
+        "vary": [],
+        "additive_fields": [],
+        "absent_fields": []
+      },
+      "error": {
+        "code": 6,
+        "name": "UNAVAILABLE",
+        "message_contains": [
+          "node-b",
+          "replace-node"
+        ]
+      }
+    },
+    {
+      "name": "ring admin: finalize to the version the cluster runs",
+      "group": "ring",
+      "kind": "exchange",
+      "status": "frozen",
+      "notes": "CONFLICT (0x1D, exit 8): the cluster already runs the version, so there is nothing to finalize.",
+      "topology": "static",
+      "replay": false,
+      "request": {
+        "opcode": 221,
+        "opcode_name": "RING_ADMIN",
+        "request_id_hex": "766563746f722d69642d7631000024d2",
+        "payload_json": {
+          "cmd": "finalize",
+          "to": {
+            "$numberInt": "8"
+          }
+        },
+        "payload_hex": "1f00000002636d64000900000066696e616c697a650010746f000800000000",
+        "allowed_fields": [
+          "cmd",
+          "database",
+          "name",
+          "bucket",
+          "rf",
+          "fields",
+          "aggregates",
+          "add",
+          "drop",
+          "slot",
+          "anyway",
+          "limit",
+          "cursor",
+          "confirm",
+          "expect_bucket_id",
+          "node_id",
+          "data_addr",
+          "witness",
+          "accept_loss",
+          "expect_seq",
+          "expect_drop_seq",
+          "roles",
+          "credential",
+          "enabled",
+          "role",
+          "db",
+          "key_id",
+          "to",
+          "durability"
+        ]
+      },
+      "response": {
+        "opcode": 162,
+        "opcode_name": "ERROR",
+        "request_id_hex": "766563746f722d69642d7631000024d2",
+        "payload_hex": "8600000010636f6465001d000000026d657373616765006a00000074686520636c757374657220616c72656164792072756e732076657273696f6e20383b206e6f7468696e6720746f2066696e616c697a652e20277374617475732075706772616465272073686f777320776861742065616368206d656d6265722063616e2072756e2e0000",
+        "payload_json": {
+          "code": {
+            "$numberInt": "29"
+          },
+          "message": "the cluster already runs version 8; nothing to finalize. 'status upgrade' shows what each member can run."
+        },
+        "fields": [
+          "code",
+          "message",
+          "detail"
+        ],
+        "vary": [],
+        "additive_fields": [],
+        "absent_fields": []
+      },
+      "error": {
+        "code": 29,
+        "name": "CONFLICT",
+        "message_contains": [
+          "nothing to finalize"
+        ]
+      }
+    },
+    {
+      "name": "ring admin: finalize without the root role",
+      "group": "ring",
+      "kind": "exchange",
+      "status": "frozen",
+      "notes": "finalize needs the root role granted on every database, which cluster-manager does not satisfy; PERMISSION_DENIED names no node.",
+      "topology": "static",
+      "replay": false,
+      "request": {
+        "opcode": 221,
+        "opcode_name": "RING_ADMIN",
+        "request_id_hex": "766563746f722d69642d7631000024d4",
+        "payload_json": {
+          "cmd": "finalize",
+          "to": {
+            "$numberInt": "8"
+          }
+        },
+        "payload_hex": "1f00000002636d64000900000066696e616c697a650010746f000800000000",
+        "allowed_fields": [
+          "cmd",
+          "database",
+          "name",
+          "bucket",
+          "rf",
+          "fields",
+          "aggregates",
+          "add",
+          "drop",
+          "slot",
+          "anyway",
+          "limit",
+          "cursor",
+          "confirm",
+          "expect_bucket_id",
+          "node_id",
+          "data_addr",
+          "witness",
+          "accept_loss",
+          "expect_seq",
+          "expect_drop_seq",
+          "roles",
+          "credential",
+          "enabled",
+          "role",
+          "db",
+          "key_id",
+          "to",
+          "durability"
+        ]
+      },
+      "response": {
+        "opcode": 162,
+        "opcode_name": "ERROR",
+        "request_id_hex": "766563746f722d69642d7631000024d4",
+        "payload_hex": "1401000010636f64650003000000026d65737361676500f8000000746869732073657373696f6e2063616e6e6f742066696e616c697a652074686520636c75737465723a2066696e616c697a65206e656564732074686520726f6f7420726f6c65206772616e746564206f6e20616c6c206461746162617365732028726f6f74402a292e204e6f7468696e672077617320646f6e652e2041736b20616e2061646d696e6973747261746f7220746f2072756e20276772616e7420726f6c6520726f6f74402a20746f203c757365723e27202861206772616e74206f6e206f6e65206461746162617365206973206e6f7420656e6f756768292069662074686520757365722073686f756c642072756e2069740000",
+        "payload_json": {
+          "code": {
+            "$numberInt": "3"
+          },
+          "message": "this session cannot finalize the cluster: finalize needs the root role granted on all databases (root@*). Nothing was done. Ask an administrator to run 'grant role root@* to <user>' (a grant on one database is not enough) if the user should run it"
+        },
+        "fields": [
+          "code",
+          "message",
+          "detail"
+        ],
+        "vary": [],
+        "additive_fields": [],
+        "absent_fields": []
+      },
+      "error": {
+        "code": 3,
+        "name": "PERMISSION_DENIED",
+        "message_contains": [
+          "root"
+        ]
+      }
+    },
+    {
+      "name": "ring admin: upgrade status without the cluster-manager role",
+      "group": "ring",
+      "kind": "exchange",
+      "status": "frozen",
+      "notes": "upgrade_status needs the cluster-manager role granted on every database; PERMISSION_DENIED names no node.",
+      "topology": "static",
+      "replay": false,
+      "request": {
+        "opcode": 221,
+        "opcode_name": "RING_ADMIN",
+        "request_id_hex": "766563746f722d69642d7631000024d6",
+        "payload_json": {
+          "cmd": "upgrade_status"
+        },
+        "payload_hex": "1d00000002636d64000f000000757067726164655f7374617475730000",
+        "allowed_fields": [
+          "cmd",
+          "database",
+          "name",
+          "bucket",
+          "rf",
+          "fields",
+          "aggregates",
+          "add",
+          "drop",
+          "slot",
+          "anyway",
+          "limit",
+          "cursor",
+          "confirm",
+          "expect_bucket_id",
+          "node_id",
+          "data_addr",
+          "witness",
+          "accept_loss",
+          "expect_seq",
+          "expect_drop_seq",
+          "roles",
+          "credential",
+          "enabled",
+          "role",
+          "db",
+          "key_id",
+          "to",
+          "durability"
+        ]
+      },
+      "response": {
+        "opcode": 162,
+        "opcode_name": "ERROR",
+        "request_id_hex": "766563746f722d69642d7631000024d6",
+        "payload_hex": "3301000010636f64650003000000026d6573736167650017010000746869732073657373696f6e2063616e6e6f742072656164207468652075706772616465207374617475733a206974206e656564732074686520636c75737465722d6d616e6167657220726f6c65206772616e746564206f6e20616c6c206461746162617365732028636c75737465722d6d616e61676572402a292e204e6f7468696e672077617320646f6e652e2041736b20616e2061646d696e6973747261746f7220746f2072756e20276772616e7420726f6c6520636c75737465722d6d616e61676572402a20746f203c757365723e27202861206772616e74206f6e206f6e65206461746162617365206973206e6f7420656e6f756768292069662074686520757365722073686f756c6420726561642069740000",
+        "payload_json": {
+          "code": {
+            "$numberInt": "3"
+          },
+          "message": "this session cannot read the upgrade status: it needs the cluster-manager role granted on all databases (cluster-manager@*). Nothing was done. Ask an administrator to run 'grant role cluster-manager@* to <user>' (a grant on one database is not enough) if the user should read it"
+        },
+        "fields": [
+          "code",
+          "message",
+          "detail"
+        ],
+        "vary": [],
+        "additive_fields": [],
+        "absent_fields": []
+      },
+      "error": {
+        "code": 3,
+        "name": "PERMISSION_DENIED",
+        "message_contains": [
+          "cluster-manager"
+        ]
+      }
+    },
+    {
+      "name": "ring admin refused: a finalize without its target",
+      "group": "ring",
+      "kind": "refuse",
+      "status": "frozen",
+      "notes": "to is required.",
+      "topology": "static",
+      "replay": false,
+      "request": {
+        "opcode": 221,
+        "opcode_name": "RING_ADMIN",
+        "request_id_hex": "766563746f722d69642d7631000024d8",
+        "payload_json": {
+          "cmd": "finalize"
+        },
+        "payload_hex": "1700000002636d64000900000066696e616c697a650000",
+        "allowed_fields": [
+          "cmd",
+          "database",
+          "name",
+          "bucket",
+          "rf",
+          "fields",
+          "aggregates",
+          "add",
+          "drop",
+          "slot",
+          "anyway",
+          "limit",
+          "cursor",
+          "confirm",
+          "expect_bucket_id",
+          "node_id",
+          "data_addr",
+          "witness",
+          "accept_loss",
+          "expect_seq",
+          "expect_drop_seq",
+          "roles",
+          "credential",
+          "enabled",
+          "role",
+          "db",
+          "key_id",
+          "to",
+          "durability"
+        ]
+      },
+      "refuse": {
+        "direction": "request",
+        "code": 4,
+        "name": "INVALID_ARGUMENT"
+      }
+    },
+    {
+      "name": "ring admin refused: a finalize to 0",
+      "group": "ring",
+      "kind": "refuse",
+      "status": "frozen",
+      "notes": "to is 1 to 255.",
+      "topology": "static",
+      "replay": false,
+      "request": {
+        "opcode": 221,
+        "opcode_name": "RING_ADMIN",
+        "request_id_hex": "766563746f722d69642d7631000024d9",
+        "payload_json": {
+          "cmd": "finalize",
+          "to": {
+            "$numberInt": "0"
+          }
+        },
+        "payload_hex": "1f00000002636d64000900000066696e616c697a650010746f000000000000",
+        "allowed_fields": [
+          "cmd",
+          "database",
+          "name",
+          "bucket",
+          "rf",
+          "fields",
+          "aggregates",
+          "add",
+          "drop",
+          "slot",
+          "anyway",
+          "limit",
+          "cursor",
+          "confirm",
+          "expect_bucket_id",
+          "node_id",
+          "data_addr",
+          "witness",
+          "accept_loss",
+          "expect_seq",
+          "expect_drop_seq",
+          "roles",
+          "credential",
+          "enabled",
+          "role",
+          "db",
+          "key_id",
+          "to",
+          "durability"
+        ]
+      },
+      "refuse": {
+        "direction": "request",
+        "code": 4,
+        "name": "INVALID_ARGUMENT"
+      }
+    },
+    {
+      "name": "ring admin refused: a finalize to 256",
+      "group": "ring",
+      "kind": "refuse",
+      "status": "frozen",
+      "notes": "to is 1 to 255.",
+      "topology": "static",
+      "replay": false,
+      "request": {
+        "opcode": 221,
+        "opcode_name": "RING_ADMIN",
+        "request_id_hex": "766563746f722d69642d7631000024da",
+        "payload_json": {
+          "cmd": "finalize",
+          "to": {
+            "$numberInt": "256"
+          }
+        },
+        "payload_hex": "1f00000002636d64000900000066696e616c697a650010746f000001000000",
+        "allowed_fields": [
+          "cmd",
+          "database",
+          "name",
+          "bucket",
+          "rf",
+          "fields",
+          "aggregates",
+          "add",
+          "drop",
+          "slot",
+          "anyway",
+          "limit",
+          "cursor",
+          "confirm",
+          "expect_bucket_id",
+          "node_id",
+          "data_addr",
+          "witness",
+          "accept_loss",
+          "expect_seq",
+          "expect_drop_seq",
+          "roles",
+          "credential",
+          "enabled",
+          "role",
+          "db",
+          "key_id",
+          "to",
+          "durability"
+        ]
+      },
+      "refuse": {
+        "direction": "request",
+        "code": 4,
+        "name": "INVALID_ARGUMENT"
+      }
+    },
+    {
+      "name": "ring admin refused: a finalize target as int64",
+      "group": "ring",
+      "kind": "refuse",
+      "status": "frozen",
+      "notes": "to is an int32.",
+      "topology": "static",
+      "replay": false,
+      "request": {
+        "opcode": 221,
+        "opcode_name": "RING_ADMIN",
+        "request_id_hex": "766563746f722d69642d7631000024db",
+        "payload_json": {
+          "cmd": "finalize",
+          "to": {
+            "$numberLong": "8"
+          }
+        },
+        "payload_hex": "2300000002636d64000900000066696e616c697a650012746f00080000000000000000",
+        "allowed_fields": [
+          "cmd",
+          "database",
+          "name",
+          "bucket",
+          "rf",
+          "fields",
+          "aggregates",
+          "add",
+          "drop",
+          "slot",
+          "anyway",
+          "limit",
+          "cursor",
+          "confirm",
+          "expect_bucket_id",
+          "node_id",
+          "data_addr",
+          "witness",
+          "accept_loss",
+          "expect_seq",
+          "expect_drop_seq",
+          "roles",
+          "credential",
+          "enabled",
+          "role",
+          "db",
+          "key_id",
+          "to",
+          "durability"
+        ]
+      },
+      "refuse": {
+        "direction": "request",
+        "code": 4,
+        "name": "INVALID_ARGUMENT"
+      }
+    },
+    {
+      "name": "ring admin refused: an upgrade status with a target",
+      "group": "ring",
+      "kind": "refuse",
+      "status": "frozen",
+      "notes": "upgrade_status takes no member besides cmd.",
+      "topology": "static",
+      "replay": false,
+      "request": {
+        "opcode": 221,
+        "opcode_name": "RING_ADMIN",
+        "request_id_hex": "766563746f722d69642d7631000024dc",
+        "payload_json": {
+          "cmd": "upgrade_status",
+          "to": {
+            "$numberInt": "8"
+          }
+        },
+        "payload_hex": "2500000002636d64000f000000757067726164655f7374617475730010746f000800000000",
+        "allowed_fields": [
+          "cmd",
+          "database",
+          "name",
+          "bucket",
+          "rf",
+          "fields",
+          "aggregates",
+          "add",
+          "drop",
+          "slot",
+          "anyway",
+          "limit",
+          "cursor",
+          "confirm",
+          "expect_bucket_id",
+          "node_id",
+          "data_addr",
+          "witness",
+          "accept_loss",
+          "expect_seq",
+          "expect_drop_seq",
+          "roles",
+          "credential",
+          "enabled",
+          "role",
+          "db",
+          "key_id",
+          "to",
+          "durability"
+        ]
+      },
+      "refuse": {
+        "direction": "request",
+        "code": 4,
+        "name": "INVALID_ARGUMENT"
+      }
+    },
+    {
+      "name": "ring admin reply refused: a next version that is not above the cluster version",
+      "group": "ring",
+      "kind": "refuse",
+      "status": "frozen",
+      "notes": "next_version is left out unless it is above cluster_version.",
+      "topology": "static",
+      "replay": false,
+      "response": {
+        "opcode": 223,
+        "opcode_name": "RING_REPLY",
+        "request_id_hex": "766563746f722d69642d7631000024dd",
+        "payload_hex": "7500000002636d64000f000000757067726164655f7374617475730010636c75737465725f76657273696f6e0007000000106e6578745f76657273696f6e0007000000106f6d69747465640000000000107265616479000000000010746f74616c0000000000046d656d6265727300050000000000",
+        "payload_json": {
+          "cmd": "upgrade_status",
+          "cluster_version": {
+            "$numberInt": "7"
+          },
+          "next_version": {
+            "$numberInt": "7"
+          },
+          "omitted": {
+            "$numberInt": "0"
+          },
+          "ready": {
+            "$numberInt": "0"
+          },
+          "total": {
+            "$numberInt": "0"
+          },
+          "members": []
+        },
+        "fields": [
+          "cmd",
+          "cluster_version",
+          "next_version",
+          "common_version",
+          "omitted",
+          "ready",
+          "total",
+          "members[].node_id",
+          "members[].build",
+          "members[].min",
+          "members[].max",
+          "members[].ready",
+          "members[].reason"
+        ],
+        "vary": [],
+        "additive_fields": [],
+        "absent_fields": []
+      },
+      "refuse": {
+        "direction": "reply",
+        "code": 4,
+        "name": "INVALID_ARGUMENT"
+      }
+    },
+    {
+      "name": "ring admin refused: a drop bucket without its confirm",
+      "group": "ring",
+      "kind": "exchange",
+      "status": "frozen",
+      "notes": "A drop_bucket repeats the name it drops as confirm; without it nothing is dropped.",
+      "topology": "static",
+      "replay": false,
+      "request": {
+        "opcode": 221,
+        "opcode_name": "RING_ADMIN",
+        "request_id_hex": "766563746f722d69642d7631000024de",
+        "payload_json": {
+          "cmd": "drop_bucket",
+          "database": "app",
+          "bucket": "User"
+        },
+        "payload_hex": "3d00000002636d64000c00000064726f705f6275636b657400026461746162617365000400000061707000026275636b65740005000000557365720000",
+        "allowed_fields": [
+          "cmd",
+          "database",
+          "name",
+          "bucket",
+          "rf",
+          "fields",
+          "aggregates",
+          "add",
+          "drop",
+          "slot",
+          "anyway",
+          "limit",
+          "cursor",
+          "confirm",
+          "expect_bucket_id",
+          "node_id",
+          "data_addr",
+          "witness",
+          "accept_loss",
+          "expect_seq",
+          "expect_drop_seq",
+          "roles",
+          "credential",
+          "enabled",
+          "role",
+          "db",
+          "key_id",
+          "to",
+          "durability"
+        ]
+      },
+      "response": {
+        "opcode": 162,
+        "opcode_name": "ERROR",
+        "request_id_hex": "766563746f722d69642d7631000024de",
+        "payload_hex": "a100000010636f64650004000000026d657373616765008500000064726f705f6275636b65743a20636f6e6669726d206973206d697373696e672e20412064726f70207265706561747320746865206e616d652069742064726f70733a2073656e6420636f6e6669726d2022557365722220616c6f6e672077697468206275636b6574202255736572222e204e6f7468696e67207761732064726f707065640000",
+        "payload_json": {
+          "code": {
+            "$numberInt": "4"
+          },
+          "message": "drop_bucket: confirm is missing. A drop repeats the name it drops: send confirm \"User\" along with bucket \"User\". Nothing was dropped"
+        },
+        "fields": [
+          "code",
+          "message",
+          "detail"
+        ],
+        "vary": [],
+        "additive_fields": [],
+        "absent_fields": []
+      },
+      "error": {
+        "code": 4,
+        "name": "INVALID_ARGUMENT",
+        "message_contains": [
+          "confirm is missing",
+          "Nothing was dropped"
+        ]
+      }
+    },
+    {
+      "name": "ring admin refused: a drop bucket whose confirm is another name",
+      "group": "ring",
+      "kind": "exchange",
+      "status": "frozen",
+      "notes": "confirm must equal bucket byte for byte; a typo, another case or a look-alike spelling is refused and nothing is dropped.",
+      "topology": "static",
+      "replay": false,
+      "request": {
+        "opcode": 221,
+        "opcode_name": "RING_ADMIN",
+        "request_id_hex": "766563746f722d69642d7631000024e0",
+        "payload_json": {
+          "cmd": "drop_bucket",
+          "database": "app",
+          "bucket": "User",
+          "confirm": "Usr"
+        },
+        "payload_hex": "4e00000002636d64000c00000064726f705f6275636b657400026461746162617365000400000061707000026275636b65740005000000557365720002636f6e6669726d00040000005573720000",
+        "allowed_fields": [
+          "cmd",
+          "database",
+          "name",
+          "bucket",
+          "rf",
+          "fields",
+          "aggregates",
+          "add",
+          "drop",
+          "slot",
+          "anyway",
+          "limit",
+          "cursor",
+          "confirm",
+          "expect_bucket_id",
+          "node_id",
+          "data_addr",
+          "witness",
+          "accept_loss",
+          "expect_seq",
+          "expect_drop_seq",
+          "roles",
+          "credential",
+          "enabled",
+          "role",
+          "db",
+          "key_id",
+          "to",
+          "durability"
+        ]
+      },
+      "response": {
+        "opcode": 162,
+        "opcode_name": "ERROR",
+        "request_id_hex": "766563746f722d69642d7631000024e0",
+        "payload_hex": "b500000010636f64650004000000026d657373616765009900000064726f705f6275636b65743a20636f6e6669726d20697320225573722220616e6420746865206275636b6574206973202255736572223b2073656e6420636f6e6669726d2022557365722220746f2064726f702069742c206f7220636865636b20746861742022557365722220697320746865206275636b657420796f75206d65616e2e204e6f7468696e67207761732064726f707065640000",
+        "payload_json": {
+          "code": {
+            "$numberInt": "4"
+          },
+          "message": "drop_bucket: confirm is \"Usr\" and the bucket is \"User\"; send confirm \"User\" to drop it, or check that \"User\" is the bucket you mean. Nothing was dropped"
+        },
+        "fields": [
+          "code",
+          "message",
+          "detail"
+        ],
+        "vary": [],
+        "additive_fields": [],
+        "absent_fields": []
+      },
+      "error": {
+        "code": 4,
+        "name": "INVALID_ARGUMENT",
+        "message_contains": [
+          "and the bucket is",
+          "Nothing was dropped"
+        ]
+      }
+    },
+    {
+      "name": "ring admin: create a buffered database",
+      "group": "ring",
+      "kind": "exchange",
+      "status": "frozen",
+      "notes": "create_database takes durability, durable or buffered. A buffered database keeps one copy and acknowledges a write before its log entry is fsynced, inside a window of at most one second. The reply names durability after storage. A durable create, or one that names no durability, is the document every earlier build sent. Needs cluster version 8.",
+      "topology": "static",
+      "replay": false,
+      "request": {
+        "opcode": 221,
+        "opcode_name": "RING_ADMIN",
+        "request_id_hex": "766563746f722d69642d7631000024e2",
+        "payload_json": {
+          "cmd": "create_database",
+          "name": "log",
+          "rf": {
+            "$numberInt": "1"
+          },
+          "durability": "buffered"
+        },
+        "payload_hex": "4d00000002636d6400100000006372656174655f646174616261736500026e616d6500040000006c6f67001072660001000000026475726162696c697479000900000062756666657265640000",
+        "allowed_fields": [
+          "cmd",
+          "database",
+          "name",
+          "bucket",
+          "rf",
+          "fields",
+          "aggregates",
+          "add",
+          "drop",
+          "slot",
+          "anyway",
+          "limit",
+          "cursor",
+          "confirm",
+          "expect_bucket_id",
+          "node_id",
+          "data_addr",
+          "witness",
+          "accept_loss",
+          "expect_seq",
+          "expect_drop_seq",
+          "roles",
+          "credential",
+          "enabled",
+          "role",
+          "db",
+          "key_id",
+          "to",
+          "durability"
+        ]
+      },
+      "response": {
+        "opcode": 223,
+        "opcode_name": "RING_REPLY",
+        "request_id_hex": "766563746f722d69642d7631000024e2",
+        "payload_hex": "6600000002636d6400100000006372656174655f6461746162617365001264617461626173655f696400020000000000000010726600010000000273746f7261676500050000006469736b00026475726162696c697479000900000062756666657265640000",
+        "payload_json": {
+          "cmd": "create_database",
+          "database_id": {
+            "$numberLong": "2"
+          },
+          "rf": {
+            "$numberInt": "1"
+          },
+          "storage": "disk",
+          "durability": "buffered"
+        },
+        "fields": [
+          "cmd",
+          "database_id",
+          "rf",
+          "bucket_id",
+          "state",
+          "decl_version",
+          "schema_version_seen",
+          "fields[].id",
+          "fields[].name",
+          "fields[].type",
+          "aggregates[].store",
+          "aggregates[].id",
+          "aggregates[].kind",
+          "aggregates[].field",
+          "aggregates[].by",
+          "aggregates[].state",
+          "buckets[].name",
+          "buckets[].bucket_id",
+          "buckets[].state",
+          "more",
+          "cursor"
+        ],
+        "vary": [],
+        "additive_fields": [],
+        "absent_fields": []
+      }
+    },
+    {
+      "name": "ring admin: describe a buffered database",
+      "group": "ring",
+      "kind": "exchange",
+      "status": "frozen",
+      "notes": "describe_database answers durability after storage only for a buffered database; a durable database leaves it out, so a driver reads an absent durability as durable.",
+      "topology": "static",
+      "replay": false,
+      "request": {
+        "opcode": 221,
+        "opcode_name": "RING_ADMIN",
+        "request_id_hex": "766563746f722d69642d7631000024e4",
+        "payload_json": {
+          "cmd": "describe_database",
+          "database": "log"
+        },
+        "payload_hex": "3200000002636d64001200000064657363726962655f64617461626173650002646174616261736500040000006c6f670000",
+        "allowed_fields": [
+          "cmd",
+          "database",
+          "name",
+          "bucket",
+          "rf",
+          "fields",
+          "aggregates",
+          "add",
+          "drop",
+          "slot",
+          "anyway",
+          "limit",
+          "cursor",
+          "confirm",
+          "expect_bucket_id",
+          "node_id",
+          "data_addr",
+          "witness",
+          "accept_loss",
+          "expect_seq",
+          "expect_drop_seq",
+          "roles",
+          "credential",
+          "enabled",
+          "role",
+          "db",
+          "key_id",
+          "to",
+          "durability"
+        ]
+      },
+      "response": {
+        "opcode": 223,
+        "opcode_name": "RING_REPLY",
+        "request_id_hex": "766563746f722d69642d7631000024e4",
+        "payload_hex": "f200000002636d64001200000064657363726962655f646174616261736500026e616d6500040000006c6f67001264617461626173655f696400020000000000000010726600010000000273746f7261676500050000006469736b00026475726162696c6974790009000000627566666572656400046275636b657473004f00000003300047000000026e616d6500060000004576656e7400026275636b65745f696400110000003166346132633962376465333030313500027374617465000700000061637469766500000010636f706965735f7265616479000020000010636f706965735f746f74616c000020000000",
+        "payload_json": {
+          "cmd": "describe_database",
+          "name": "log",
+          "database_id": {
+            "$numberLong": "2"
+          },
+          "rf": {
+            "$numberInt": "1"
+          },
+          "storage": "disk",
+          "durability": "buffered",
+          "buckets": [
+            {
+              "name": "Event",
+              "bucket_id": "1f4a2c9b7de30015",
+              "state": "active"
+            }
+          ],
+          "copies_ready": {
+            "$numberInt": "8192"
+          },
+          "copies_total": {
+            "$numberInt": "8192"
+          }
+        },
+        "fields": [
+          "cmd",
+          "name",
+          "database_id",
+          "rf",
+          "storage",
+          "durability",
+          "copies_ready",
+          "copies_total",
+          "buckets[].name",
+          "buckets[].bucket_id",
+          "buckets[].state",
+          "more",
+          "cursor"
+        ],
+        "vary": [],
+        "additive_fields": [],
+        "absent_fields": []
+      }
+    },
+    {
+      "name": "ring admin: create a buffered database with two copies",
+      "group": "ring",
+      "kind": "exchange",
+      "status": "frozen",
+      "notes": "INVALID_ARGUMENT (0x04, exit 2): a buffered database keeps one copy in this release. The refusal comes before any replication-factor rule, so it is the answer on a cluster of any size. Nothing was created.",
+      "topology": "static",
+      "replay": false,
+      "request": {
+        "opcode": 221,
+        "opcode_name": "RING_ADMIN",
+        "request_id_hex": "766563746f722d69642d7631000024e6",
+        "payload_json": {
+          "cmd": "create_database",
+          "name": "log",
+          "rf": {
+            "$numberInt": "2"
+          },
+          "durability": "buffered"
+        },
+        "payload_hex": "4d00000002636d6400100000006372656174655f646174616261736500026e616d6500040000006c6f67001072660002000000026475726162696c697479000900000062756666657265640000",
+        "allowed_fields": [
+          "cmd",
+          "database",
+          "name",
+          "bucket",
+          "rf",
+          "fields",
+          "aggregates",
+          "add",
+          "drop",
+          "slot",
+          "anyway",
+          "limit",
+          "cursor",
+          "confirm",
+          "expect_bucket_id",
+          "node_id",
+          "data_addr",
+          "witness",
+          "accept_loss",
+          "expect_seq",
+          "expect_drop_seq",
+          "roles",
+          "credential",
+          "enabled",
+          "role",
+          "db",
+          "key_id",
+          "to",
+          "durability"
+        ]
+      },
+      "response": {
+        "opcode": 162,
+        "opcode_name": "ERROR",
+        "request_id_hex": "766563746f722d69642d7631000024e6",
+        "payload_hex": "4001000010636f64650004000000026d6573736167650024010000446174616261736520226c6f67223a206475726162696c6974793a206275666665726564206b65657073206f6e6520636f707920696e20746869732072656c656173652c20616e642074686973206372656174652061736b7320666f72207265706c69636174696f6e5f666163746f7220322e204e6f7468696e672077617320637265617465642e2052756e2027637265617465206461746162617365206c6f67207b207265706c69636174696f6e5f666163746f723a20312c206475726162696c6974793a206275666665726564207d272c206f72206c65617665206f7574206475726162696c69747920746f206b6565702065766572792061636b6e6f776c65646765642077726974652064757261626c652077697468203220636f706965732e0000",
+        "payload_json": {
+          "code": {
+            "$numberInt": "4"
+          },
+          "message": "Database \"log\": durability: buffered keeps one copy in this release, and this create asks for replication_factor 2. Nothing was created. Run 'create database log { replication_factor: 1, durability: buffered }', or leave out durability to keep every acknowledged write durable with 2 copies."
+        },
+        "fields": [
+          "code",
+          "message",
+          "detail"
+        ],
+        "vary": [],
+        "additive_fields": [],
+        "absent_fields": []
+      },
+      "error": {
+        "code": 4,
+        "name": "INVALID_ARGUMENT",
+        "message_contains": [
+          "keeps one copy",
+          "Nothing was created"
+        ]
+      }
+    },
+    {
+      "name": "ring admin: make a buffered database durable",
+      "group": "ring",
+      "kind": "exchange",
+      "status": "frozen",
+      "notes": "alter_database takes exactly one of rf and durability. durability accepts only durable: the database was created buffered, and this commits the change and then waits until every member's log is on disk, so every write answered while it was buffered is durable and every later one is durable before it is answered. The reply is the committed row with durability \"durable\" and synced_nodes, the members that confirmed. An alter of a database that is already durable commits nothing and still confirms, so a repeat after an UNAVAILABLE finishes the confirmation. Needs write access to the database and cluster version 8.",
+      "topology": "static",
+      "replay": false,
+      "request": {
+        "opcode": 221,
+        "opcode_name": "RING_ADMIN",
+        "request_id_hex": "766563746f722d69642d7631000024e8",
+        "payload_json": {
+          "cmd": "alter_database",
+          "database": "log",
+          "durability": "durable"
+        },
+        "payload_hex": "4700000002636d64000f000000616c7465725f64617461626173650002646174616261736500040000006c6f6700026475726162696c697479000800000064757261626c650000",
+        "allowed_fields": [
+          "cmd",
+          "database",
+          "name",
+          "bucket",
+          "rf",
+          "fields",
+          "aggregates",
+          "add",
+          "drop",
+          "slot",
+          "anyway",
+          "limit",
+          "cursor",
+          "confirm",
+          "expect_bucket_id",
+          "node_id",
+          "data_addr",
+          "witness",
+          "accept_loss",
+          "expect_seq",
+          "expect_drop_seq",
+          "roles",
+          "credential",
+          "enabled",
+          "role",
+          "db",
+          "key_id",
+          "to",
+          "durability"
+        ]
+      },
+      "response": {
+        "opcode": 223,
+        "opcode_name": "RING_REPLY",
+        "request_id_hex": "766563746f722d69642d7631000024e8",
+        "payload_hex": "9400000002636d64000f000000616c7465725f6461746162617365001264617461626173655f69640002000000000000001072660001000000107761735f7266000100000010636f706965735f7265616479000020000010636f706965735f746f74616c0000200000026475726162696c697479000800000064757261626c65001073796e6365645f6e6f646573000300000000",
+        "payload_json": {
+          "cmd": "alter_database",
+          "database_id": {
+            "$numberLong": "2"
+          },
+          "rf": {
+            "$numberInt": "1"
+          },
+          "was_rf": {
+            "$numberInt": "1"
+          },
+          "copies_ready": {
+            "$numberInt": "8192"
+          },
+          "copies_total": {
+            "$numberInt": "8192"
+          },
+          "durability": "durable",
+          "synced_nodes": {
+            "$numberInt": "3"
+          }
+        },
+        "fields": [
+          "cmd",
+          "database_id",
+          "rf",
+          "was_rf",
+          "copies_ready",
+          "copies_total",
+          "durability",
+          "synced_nodes"
+        ],
+        "vary": [],
+        "additive_fields": [],
+        "absent_fields": []
+      }
+    },
+    {
+      "name": "ring admin: sync a database",
+      "group": "ring",
+      "kind": "exchange",
+      "status": "frozen",
+      "notes": "sync_database takes database. On success every write acknowledged to the database before the request was sent is on disk on every member: the log is shared, so each member makes its whole log durable, one fsync per member however many databases it holds. The reply is database_id and synced_nodes. It is accepted on a durable database. Needs write access to the database and cluster version 8.",
+      "topology": "static",
+      "replay": false,
+      "request": {
+        "opcode": 221,
+        "opcode_name": "RING_ADMIN",
+        "request_id_hex": "766563746f722d69642d7631000024ea",
+        "payload_json": {
+          "cmd": "sync_database",
+          "database": "load"
+        },
+        "payload_hex": "2f00000002636d64000e00000073796e635f64617461626173650002646174616261736500050000006c6f61640000",
+        "allowed_fields": [
+          "cmd",
+          "database",
+          "name",
+          "bucket",
+          "rf",
+          "fields",
+          "aggregates",
+          "add",
+          "drop",
+          "slot",
+          "anyway",
+          "limit",
+          "cursor",
+          "confirm",
+          "expect_bucket_id",
+          "node_id",
+          "data_addr",
+          "witness",
+          "accept_loss",
+          "expect_seq",
+          "expect_drop_seq",
+          "roles",
+          "credential",
+          "enabled",
+          "role",
+          "db",
+          "key_id",
+          "to",
+          "durability"
+        ]
+      },
+      "response": {
+        "opcode": 223,
+        "opcode_name": "RING_REPLY",
+        "request_id_hex": "766563746f722d69642d7631000024ea",
+        "payload_hex": "4300000002636d64000e00000073796e635f6461746162617365001264617461626173655f69640003000000000000001073796e6365645f6e6f646573000300000000",
+        "payload_json": {
+          "cmd": "sync_database",
+          "database_id": {
+            "$numberLong": "3"
+          },
+          "synced_nodes": {
+            "$numberInt": "3"
+          }
+        },
+        "fields": [
+          "cmd",
+          "database_id",
+          "synced_nodes"
+        ],
+        "vary": [],
+        "additive_fields": [],
+        "absent_fields": []
+      }
+    },
+    {
+      "name": "ring admin: sync a database a member did not confirm",
+      "group": "ring",
+      "kind": "exchange",
+      "status": "frozen",
+      "notes": "UNAVAILABLE (0x06, exit 8): a member did not confirm within 30 s that its log is on disk, so writes acknowledged to the database on it are not confirmed durable. Nothing was lost by asking; run it again once the member is up.",
+      "topology": "static",
+      "replay": false,
+      "request": {
+        "opcode": 221,
+        "opcode_name": "RING_ADMIN",
+        "request_id_hex": "766563746f722d69642d7631000024ec",
+        "payload_json": {
+          "cmd": "sync_database",
+          "database": "load"
+        },
+        "payload_hex": "2f00000002636d64000e00000073796e635f64617461626173650002646174616261736500050000006c6f61640000",
+        "allowed_fields": [
+          "cmd",
+          "database",
+          "name",
+          "bucket",
+          "rf",
+          "fields",
+          "aggregates",
+          "add",
+          "drop",
+          "slot",
+          "anyway",
+          "limit",
+          "cursor",
+          "confirm",
+          "expect_bucket_id",
+          "node_id",
+          "data_addr",
+          "witness",
+          "accept_loss",
+          "expect_seq",
+          "expect_drop_seq",
+          "roles",
+          "credential",
+          "enabled",
+          "role",
+          "db",
+          "key_id",
+          "to",
+          "durability"
+        ]
+      },
+      "response": {
+        "opcode": 162,
+        "opcode_name": "ERROR",
+        "request_id_hex": "766563746f722d69642d7631000024ec",
+        "payload_hex": "f501000010636f64650006000000026d65737361676500d901000073796e635f6461746162617365206c6f61643a206e6f64652d6220646964206e6f7420636f6e6669726d207468617420697473206c6f67206973206f6e206469736b20286e6f20616e7377657220696e2074696d653b20746865206e6f646520796f752061736b656420776169747320757020746f203330207320666f722065616368206d656d626572292c20736f207772697465732061636b6e6f776c656467656420746f206c6f6164206f6e206e6f64652d6220617265206e6f7420636f6e6669726d65642064757261626c652e204e6f7468696e6720776173206c6f73742062792061736b696e672e2052756e20276e6f6465732720746f207365652077686574686572206e6f64652d622069732075703b206f6e63652069742069732c2072756e2027616c746572206461746162617365206c6f6164207b206475726162696c6974793a2064757261626c65207d272c20776869636820636f6e6669726d732065766572792061636b6e6f776c656467656420777269746520616e64206b65657073206c61746572206f6e65732064757261626c652c206f722072756e20746865206c6f616420616761696e2c20776869636820656e64732077697468207468652073616d6520636f6e6669726d6174696f6e2e0000",
+        "payload_json": {
+          "code": {
+            "$numberInt": "6"
+          },
+          "message": "sync_database load: node-b did not confirm that its log is on disk (no answer in time; the node you asked waits up to 30 s for each member), so writes acknowledged to load on node-b are not confirmed durable. Nothing was lost by asking. Run 'nodes' to see whether node-b is up; once it is, run 'alter database load { durability: durable }', which confirms every acknowledged write and keeps later ones durable, or run the load again, which ends with the same confirmation."
+        },
+        "fields": [
+          "code",
+          "message",
+          "detail"
+        ],
+        "vary": [],
+        "additive_fields": [],
+        "absent_fields": []
+      },
+      "error": {
+        "code": 6,
+        "name": "UNAVAILABLE",
+        "message_contains": [
+          "node-b did not confirm",
+          "Nothing was lost by asking"
+        ]
+      }
+    },
+    {
+      "name": "ring admin: make a durable database buffered",
+      "group": "ring",
+      "kind": "exchange",
+      "status": "frozen",
+      "notes": "INVALID_ARGUMENT (0x04, exit 2): an alter only makes a buffered database durable; a durable database cannot become buffered. Nothing was changed.",
+      "topology": "static",
+      "replay": false,
+      "request": {
+        "opcode": 221,
+        "opcode_name": "RING_ADMIN",
+        "request_id_hex": "766563746f722d69642d7631000024ee",
+        "payload_json": {
+          "cmd": "alter_database",
+          "database": "log",
+          "durability": "buffered"
+        },
+        "payload_hex": "4800000002636d64000f000000616c7465725f64617461626173650002646174616261736500040000006c6f6700026475726162696c697479000900000062756666657265640000",
+        "allowed_fields": [
+          "cmd",
+          "database",
+          "name",
+          "bucket",
+          "rf",
+          "fields",
+          "aggregates",
+          "add",
+          "drop",
+          "slot",
+          "anyway",
+          "limit",
+          "cursor",
+          "confirm",
+          "expect_bucket_id",
+          "node_id",
+          "data_addr",
+          "witness",
+          "accept_loss",
+          "expect_seq",
+          "expect_drop_seq",
+          "roles",
+          "credential",
+          "enabled",
+          "role",
+          "db",
+          "key_id",
+          "to",
+          "durability"
+        ]
+      },
+      "response": {
+        "opcode": 162,
+        "opcode_name": "ERROR",
+        "request_id_hex": "766563746f722d69642d7631000024ee",
+        "payload_hex": "4701000010636f64650004000000026d657373616765002b010000446174616261736520226c6f6722206b656570732065766572792061636b6e6f776c65646765642077726974652064757261626c652c20616e64206d616b696e67206974206275666665726564206973206e6f7420737570706f7274656420696e20746869732072656c656173652e204e6f7468696e6720776173206368616e6765642e204372656174652061206e657720646174616261736520776974682027637265617465206461746162617365203c6e616d653e207b207265706c69636174696f6e5f666163746f723a20312c206475726162696c6974793a206275666665726564207d2720616e64206c6f616420697420776974682074686520726573746f7265206f7220696e6765737420636f6d6d616e642773202d2d627566666572656420666c61672e0000",
+        "payload_json": {
+          "code": {
+            "$numberInt": "4"
+          },
+          "message": "Database \"log\" keeps every acknowledged write durable, and making it buffered is not supported in this release. Nothing was changed. Create a new database with 'create database <name> { replication_factor: 1, durability: buffered }' and load it with the restore or ingest command's --buffered flag."
+        },
+        "fields": [
+          "code",
+          "message",
+          "detail"
+        ],
+        "vary": [],
+        "additive_fields": [],
+        "absent_fields": []
+      },
+      "error": {
+        "code": 4,
+        "name": "INVALID_ARGUMENT",
+        "message_contains": [
+          "is not supported in this release",
+          "Nothing was changed"
+        ]
+      }
+    },
+    {
+      "name": "ring admin: describe a member that is catching up",
+      "group": "ring",
+      "kind": "exchange",
+      "status": "frozen",
+      "notes": "describe_node on a member that is behind also answers catch_up after password_key and before host: pairs_behind, how many of its copies are not yet proven current with their owners; held, how many pairs it owns are held until it has caught up; seeding, how many pairs are still being copied to it; and checked, whether it has looked since it started. All four are always written, so 0 and false are answers and not absences, and a driver reads checked false as counts that say nothing yet.",
+      "topology": "static",
+      "replay": false,
+      "request": {
+        "opcode": 221,
+        "opcode_name": "RING_ADMIN",
+        "request_id_hex": "766563746f722d69642d7631000024f0",
+        "payload_json": {
+          "cmd": "describe_node"
+        },
+        "payload_hex": "1c00000002636d64000e00000064657363726962655f6e6f64650000",
+        "allowed_fields": [
+          "cmd",
+          "database",
+          "name",
+          "bucket",
+          "rf",
+          "fields",
+          "aggregates",
+          "add",
+          "drop",
+          "slot",
+          "anyway",
+          "limit",
+          "cursor",
+          "confirm",
+          "expect_bucket_id",
+          "node_id",
+          "data_addr",
+          "witness",
+          "accept_loss",
+          "expect_seq",
+          "expect_drop_seq",
+          "roles",
+          "credential",
+          "enabled",
+          "role",
+          "db",
+          "key_id",
+          "to",
+          "durability"
+        ]
+      },
+      "response": {
+        "opcode": 223,
+        "opcode_name": "RING_REPLY",
+        "request_id_hex": "766563746f722d69642d7631000024f0",
+        "payload_hex": "c702000002636d64000e00000064657363726962655f6e6f646500026e6f64655f696400070000006e6f64652d61000276657273696f6e0006000000646576656c0012757074696d655f6d730080ee360000000000026d656d6265725f7374617465000700000061637469766500106d656d62657273000300000010766f7465727300030000001265706f6368000400000000000000026c656164657200070000006e6f64652d62001064656661756c745f726600020000000273657276696e6700030000006f6b000273746174655f72616e67650004000000312d3400026b65795f696400480000005348413235363a323261343830353135393463313934396465656437303430383530633166306638373634353337663531393162653536373332643136613534633164383135330002636c75737465725f6964656e7469747900480000005348413235363a613637376564663466343734393664393538336432303938336232383238356661373562316564393237386162346330363064333631616333633531616264340010636c75737465725f76657273696f6e00040000000270617373776f72645f6b6579000500000068656c64000363617463685f757000440000001270616972735f626568696e640060000000000000001268656c640060000000000000001273656564696e6700020000000000000008636865636b656400010003686f737400b60000001063707573000400000010686f73745f637075730008000000016c6f61645f3100000000000000e03f016c6f61645f35009a9999999999d93f016c6f61645f313500333333333333d33f126d656d5f75736564000000004000000000126d656d5f746f74616c000000000002000000026d656d5f736f757263650005000000686f7374001270726f636573735f757365640000000010000000001270726f636573735f6c696d69740000000000010000000000",
+        "payload_json": {
+          "cmd": "describe_node",
+          "node_id": "node-a",
+          "version": "devel",
+          "uptime_ms": {
+            "$numberLong": "3600000"
+          },
+          "member_state": "active",
+          "members": {
+            "$numberInt": "3"
+          },
+          "voters": {
+            "$numberInt": "3"
+          },
+          "epoch": {
+            "$numberLong": "4"
+          },
+          "leader": "node-b",
+          "default_rf": {
+            "$numberInt": "2"
+          },
+          "serving": "ok",
+          "state_range": "1-4",
+          "key_id": "SHA256:22a48051594c1949deed7040850c1f0f8764537f5191be56732d16a54c1d8153",
+          "cluster_identity": "SHA256:a677edf4f47496d9583d20983b28285fa75b1ed9278ab4c060d361ac3c51abd4",
+          "cluster_version": {
+            "$numberInt": "4"
+          },
+          "password_key": "held",
+          "catch_up": {
+            "pairs_behind": {
+              "$numberLong": "96"
+            },
+            "held": {
+              "$numberLong": "96"
+            },
+            "seeding": {
+              "$numberLong": "2"
+            },
+            "checked": true
+          },
+          "host": {
+            "cpus": {
+              "$numberInt": "4"
+            },
+            "host_cpus": {
+              "$numberInt": "8"
+            },
+            "load_1": {
+              "$numberDouble": "0.5"
+            },
+            "load_5": {
+              "$numberDouble": "0.4"
+            },
+            "load_15": {
+              "$numberDouble": "0.3"
+            },
+            "mem_used": {
+              "$numberLong": "1073741824"
+            },
+            "mem_total": {
+              "$numberLong": "8589934592"
+            },
+            "mem_source": "host",
+            "process_used": {
+              "$numberLong": "268435456"
+            },
+            "process_limit": {
+              "$numberLong": "4294967296"
+            }
+          }
+        },
+        "fields": [
+          "cmd",
+          "node_id",
+          "version",
+          "uptime_ms",
+          "member_state",
+          "members",
+          "voters",
+          "epoch",
+          "leader",
+          "default_rf",
+          "serving",
+          "state_range",
+          "refused_peers[]",
+          "key_id",
+          "cluster_identity",
+          "cluster_version",
+          "password_key",
+          "catch_up.pairs_behind",
+          "catch_up.held",
+          "catch_up.seeding",
+          "catch_up.checked",
+          "host.cpus",
+          "host.host_cpus",
+          "host.load_1",
+          "host.load_5",
+          "host.load_15",
+          "host.mem_used",
+          "host.mem_total",
+          "host.mem_source",
+          "host.process_used",
+          "host.process_limit"
+        ],
+        "vary": [],
+        "additive_fields": [],
+        "absent_fields": []
+      }
+    },
+    {
+      "name": "ring error: UNAVAILABLE of a write, not_applied",
+      "group": "ring",
+      "kind": "exchange",
+      "status": "frozen",
+      "notes": "write_outcome not_applied: the node took no position and wrote nothing (a held pair, a pair that is not ready, a bucket it cannot yet resolve), so the write can be sent again, under the same request id or a new one, and no dedupe window is needed. The member is the last member of the error, after detail, and only UNAVAILABLE carries it. An older node writes the frame without it; read that as unknown.",
+      "topology": "static",
+      "replay": false,
+      "request": {
+        "opcode": 220,
+        "opcode_name": "RING_KEYED",
+        "request_id_hex": "766563746f722d69642d7631000024f2",
+        "payload_hex": "0000000000000004000000000000000900001388011f4a2c9b7de300150000000000000001000000000000000100000000000000000000000000000000506164610000000000090204000000616461000001000200000009020400000041646100",
+        "allowed_fields": []
+      },
+      "response": {
+        "opcode": 162,
+        "opcode_name": "ERROR",
+        "request_id_hex": "766563746f722d69642d7631000024f2",
+        "payload_hex": "ea00000010636f64650006000000026d65737361676500af00000074686520696e7365727420696e746f206170702e5573657220776173206e6f74206f726465726564206865726520626563617573652074686520706169722069732068656c6420666f7220612068616e646f66662e204e6f7468696e6720776173207772697474656e2e20526574727920697420696e206120666577207365636f6e64733a20612072657472792077697468207468652073616d6520726571756573742069642069732073616665000277726974655f6f7574636f6d65000c0000006e6f745f6170706c6965640000",
+        "payload_json": {
+          "code": {
+            "$numberInt": "6"
+          },
+          "message": "the insert into app.User was not ordered here because the pair is held for a handoff. Nothing was written. Retry it in a few seconds: a retry with the same request id is safe",
+          "write_outcome": "not_applied"
+        },
+        "fields": [
+          "code",
+          "message",
+          "detail",
+          "write_outcome"
+        ],
+        "vary": [],
+        "additive_fields": [],
+        "absent_fields": []
+      },
+      "error": {
+        "code": 6,
+        "name": "UNAVAILABLE",
+        "write_outcome": "not_applied",
+        "message_contains": [
+          "same request id"
+        ]
+      }
+    },
+    {
+      "name": "ring error: UNAVAILABLE of a write, applied",
+      "group": "ring",
+      "kind": "exchange",
+      "status": "frozen",
+      "notes": "write_outcome applied: the write took its position and the node could not return its result (here the apply failed after the log append and the pair is replaying). Send the same request id again and the owner answers from its dedupe entry; a new request id would apply the write twice, so never resend a push, pop, take, claim or inc under a new one.",
+      "topology": "static",
+      "replay": false,
+      "request": {
+        "opcode": 220,
+        "opcode_name": "RING_KEYED",
+        "request_id_hex": "766563746f722d69642d7631000024f4",
+        "payload_hex": "0000000000000004000000000000000900001388011f4a2c9b7de300150000000000000001000000000000000100000000000000000000000000000000506164610000000000090204000000616461000001000200000009020400000041646100",
+        "allowed_fields": []
+      },
+      "response": {
+        "opcode": 162,
+        "opcode_name": "ERROR",
+        "request_id_hex": "766563746f722d69642d7631000024f4",
+        "payload_hex": "e100000010636f64650006000000026d65737361676500aa00000074686520777269746520746f206170702e557365722069732064757261626c6520617420343a393832313320627574206170706c79696e67206974206661696c65642c20736f20697420686173206e6f20726573756c742e2052657472792069742077697468207468652073616d65207265717565737420696420746f20726561642069747320616e73776572206f6e636520746865207061697220686173207265636f7665726564000277726974655f6f7574636f6d6500080000006170706c6965640000",
+        "payload_json": {
+          "code": {
+            "$numberInt": "6"
+          },
+          "message": "the write to app.User is durable at 4:98213 but applying it failed, so it has no result. Retry it with the same request id to read its answer once the pair has recovered",
+          "write_outcome": "applied"
+        },
+        "fields": [
+          "code",
+          "message",
+          "detail",
+          "write_outcome"
+        ],
+        "vary": [],
+        "additive_fields": [],
+        "absent_fields": []
+      },
+      "error": {
+        "code": 6,
+        "name": "UNAVAILABLE",
+        "write_outcome": "applied",
+        "message_contains": [
+          "same request id"
+        ]
+      }
+    },
+    {
+      "name": "ring error: UNAVAILABLE of a write, unknown",
+      "group": "ring",
+      "kind": "exchange",
+      "status": "frozen",
+      "notes": "write_outcome unknown: the node cannot tell whether the write took effect (a store sync that failed after the commit, a forward whose connection broke, any error the node did not classify). Read the document first, or resend only an idempotent write under the same request id. The absence of the member means the same.",
+      "topology": "static",
+      "replay": false,
+      "request": {
+        "opcode": 220,
+        "opcode_name": "RING_KEYED",
+        "request_id_hex": "766563746f722d69642d7631000024f6",
+        "payload_hex": "0000000000000004000000000000000900001388011f4a2c9b7de300150000000000000001000000000000000100000000000000000000000000000000506164610000000000090204000000616461000001000200000009020400000041646100",
+        "allowed_fields": []
+      },
+      "response": {
+        "opcode": 162,
+        "opcode_name": "ERROR",
+        "request_id_hex": "766563746f722d69642d7631000024f6",
+        "payload_hex": "e000000010636f64650006000000026d65737361676500a9000000706f736974696f6e20343a3938323133206f6620726571756573742030306131206973206170706c6965642c2062757420746865206e6f64652073746f726520636f756c64206e6f742073796e6320697420746f206469736b2c20736f207768657468657220697420737572766976657320612072657374617274206973206e6f74206b6e6f776e3b2072657472792077697468207468652073616d652072657175657374206964000277726974655f6f7574636f6d650008000000756e6b6e6f776e0000",
+        "payload_json": {
+          "code": {
+            "$numberInt": "6"
+          },
+          "message": "position 4:98213 of request 00a1 is applied, but the node store could not sync it to disk, so whether it survives a restart is not known; retry with the same request id",
+          "write_outcome": "unknown"
+        },
+        "fields": [
+          "code",
+          "message",
+          "detail",
+          "write_outcome"
+        ],
+        "vary": [],
+        "additive_fields": [],
+        "absent_fields": []
+      },
+      "error": {
+        "code": 6,
+        "name": "UNAVAILABLE",
+        "write_outcome": "unknown",
+        "message_contains": [
+          "same request id"
+        ]
+      }
+    },
+    {
+      "name": "ring batch: the not-attempted tail carries not_applied",
+      "group": "ring",
+      "kind": "exchange",
+      "status": "frozen",
+      "notes": "Each refused operation of a batch carries the write_outcome of its own refusal, inside its error bytes: the operations the deadline never reached say not_applied, and the operation that ran is a reply, which has no error and so no member. The frame stays a RING_REPLY with outcome partial.",
+      "topology": "static",
+      "replay": false,
+      "request": {
+        "opcode": 224,
+        "opcode_name": "RING_BATCH",
+        "request_id_hex": "766563746f722d69642d7631000024f8",
+        "payload_hex": "000000000000000400000000000000090000138803031f4a2c9b7de300150000000000000001000000000000000100000000000000000000000000000000506164610000000000090204000000616461000001000200000009020400000041646100031f4a2c9b7de300150000000000000001000000000000000100000000000000000000000000000000506164610000000000090204000000616461000001000200000009020400000041646100031f4a2c9b7de300150000000000000001000000000000000100000000000000000000000000000000506164610000000000090204000000616461000001000200000009020400000041646100",
+        "allowed_fields": []
+      },
+      "response": {
+        "opcode": 223,
+        "opcode_name": "RING_REPLY",
+        "request_id_hex": "766563746f722d69642d7631000024f8",
+        "payload_hex": "aa0200001265706f63680004000000000000001273746174655f736571000900000000000000026f7574636f6d6500080000007061727469616c0004616e73776572730065020000033000a1000000057265706c79009000000000900000000277726974655f6f7574636f6d6500080000006170706c6965640010636f706965735f636f6e6669726d65640001000000027365727665645f627900070000006e6f64652d610002706f736974696f6e0008000000343a3938323133000269640004000000616461001265706f63680004000000000000001273746174655f7365710009000000000000000000033100db000000056572726f7200ca00000000ca00000010636f64650006000000026d657373616765008f0000006f7065726174696f6e206e6f7420617474656d707465643a20746865206261746368277320646561646c696e6520776173207370656e74206265666f726520697420737461727465642e20497420776173206e6f74206170706c6965642e20526573656e64207468652077686f6c65206672616d652077697468207468652073616d652072657175657374206964000277726974655f6f7574636f6d65000c0000006e6f745f6170706c696564000000033200db000000056572726f7200ca00000000ca00000010636f64650006000000026d657373616765008f0000006f7065726174696f6e206e6f7420617474656d707465643a20746865206261746368277320646561646c696e6520776173207370656e74206265666f726520697420737461727465642e20497420776173206e6f74206170706c6965642e20526573656e64207468652077686f6c65206672616d652077697468207468652073616d652072657175657374206964000277726974655f6f7574636f6d65000c0000006e6f745f6170706c6965640000000000",
+        "payload_json": {
+          "epoch": {
+            "$numberLong": "4"
+          },
+          "state_seq": {
+            "$numberLong": "9"
+          },
+          "outcome": "partial",
+          "answers": [
+            {
+              "reply": {
+                "$binary": {
+                  "base64": "kAAAAAJ3cml0ZV9vdXRjb21lAAgAAABhcHBsaWVkABBjb3BpZXNfY29uZmlybWVkAAEAAAACc2VydmVkX2J5AAcAAABub2RlLWEAAnBvc2l0aW9uAAgAAAA0Ojk4MjEzAAJpZAAEAAAAYWRhABJlcG9jaAAEAAAAAAAAABJzdGF0ZV9zZXEACQAAAAAAAAAA",
+                  "subType": "00"
+                }
+              }
+            },
+            {
+              "error": {
+                "$binary": {
+                  "base64": "ygAAABBjb2RlAAYAAAACbWVzc2FnZQCPAAAAb3BlcmF0aW9uIG5vdCBhdHRlbXB0ZWQ6IHRoZSBiYXRjaCdzIGRlYWRsaW5lIHdhcyBzcGVudCBiZWZvcmUgaXQgc3RhcnRlZC4gSXQgd2FzIG5vdCBhcHBsaWVkLiBSZXNlbmQgdGhlIHdob2xlIGZyYW1lIHdpdGggdGhlIHNhbWUgcmVxdWVzdCBpZAACd3JpdGVfb3V0Y29tZQAMAAAAbm90X2FwcGxpZWQAAA==",
+                  "subType": "00"
+                }
+              }
+            },
+            {
+              "error": {
+                "$binary": {
+                  "base64": "ygAAABBjb2RlAAYAAAACbWVzc2FnZQCPAAAAb3BlcmF0aW9uIG5vdCBhdHRlbXB0ZWQ6IHRoZSBiYXRjaCdzIGRlYWRsaW5lIHdhcyBzcGVudCBiZWZvcmUgaXQgc3RhcnRlZC4gSXQgd2FzIG5vdCBhcHBsaWVkLiBSZXNlbmQgdGhlIHdob2xlIGZyYW1lIHdpdGggdGhlIHNhbWUgcmVxdWVzdCBpZAACd3JpdGVfb3V0Y29tZQAMAAAAbm90X2FwcGxpZWQAAA==",
+                  "subType": "00"
+                }
+              }
+            }
+          ]
+        },
+        "fields": [
+          "write_outcome",
+          "copies_confirmed",
+          "served_by",
+          "position",
+          "id",
+          "found",
+          "elements",
+          "keys",
+          "priorities",
+          "scores",
+          "scanned",
+          "skipped",
+          "entries",
+          "lease",
+          "count",
+          "more",
+          "cursor",
+          "deduped",
+          "reason",
+          "guard_field",
+          "document",
+          "document_truncated",
+          "epoch",
+          "state_seq",
+          "outcome",
+          "answers",
+          "expanded",
+          "expand_filtered",
+          "served_from",
+          "aggregate"
+        ],
+        "vary": [],
+        "additive_fields": [],
+        "absent_fields": []
+      }
+    },
+    {
+      "name": "ring error refused: write_outcome with a word outside the three",
+      "group": "ring",
+      "kind": "refuse",
+      "status": "frozen",
+      "notes": "write_outcome is not_applied, applied or unknown. Any other word, applied_degraded included (a degraded data write is a success), is not an error a driver may act on.",
+      "topology": "static",
+      "replay": false,
+      "response": {
+        "opcode": 162,
+        "opcode_name": "ERROR",
+        "request_id_hex": "766563746f722d69642d7631000024fa",
+        "payload_hex": "5900000010636f64650006000000026d6573736167650024000000746865207772697465206d6179206e6f742068617665206265656e206170706c696564000277726974655f6f7574636f6d6500060000006d617962650000",
+        "payload_json": {
+          "code": {
+            "$numberInt": "6"
+          },
+          "message": "the write may not have been applied",
+          "write_outcome": "maybe"
+        },
+        "fields": [
+          "code",
+          "message",
+          "detail",
+          "write_outcome"
+        ],
+        "vary": [],
+        "additive_fields": [],
+        "absent_fields": []
+      },
+      "refuse": {
+        "direction": "error",
+        "code": 4,
+        "name": "INVALID_ARGUMENT"
+      }
+    },
+    {
+      "name": "ring error refused: write_outcome empty",
+      "group": "ring",
+      "kind": "refuse",
+      "status": "frozen",
+      "notes": "An empty write_outcome is refused: the member is absent when the server has nothing to say, never written empty.",
+      "topology": "static",
+      "replay": false,
+      "response": {
+        "opcode": 162,
+        "opcode_name": "ERROR",
+        "request_id_hex": "766563746f722d69642d7631000024fb",
+        "payload_hex": "5400000010636f64650006000000026d6573736167650024000000746865207772697465206d6179206e6f742068617665206265656e206170706c696564000277726974655f6f7574636f6d6500010000000000",
+        "payload_json": {
+          "code": {
+            "$numberInt": "6"
+          },
+          "message": "the write may not have been applied",
+          "write_outcome": ""
+        },
+        "fields": [
+          "code",
+          "message",
+          "detail",
+          "write_outcome"
+        ],
+        "vary": [],
+        "additive_fields": [],
+        "absent_fields": []
+      },
+      "refuse": {
+        "direction": "error",
+        "code": 4,
+        "name": "INVALID_ARGUMENT"
+      }
+    },
+    {
+      "name": "ring error refused: write_outcome before detail",
+      "group": "ring",
+      "kind": "refuse",
+      "status": "frozen",
+      "notes": "write_outcome is the last member of the error, after detail. Placed before it the payload has no canonical layout and is refused, on any code.",
+      "topology": "static",
+      "replay": false,
+      "response": {
+        "opcode": 162,
+        "opcode_name": "ERROR",
+        "request_id_hex": "766563746f722d69642d7631000024fc",
+        "payload_hex": "ae00000010636f64650013000000026d657373616765001c000000736c6f7420353733372062656c6f6e677320746f206e6f64652d62000277726974655f6f7574636f6d65000c0000006e6f745f6170706c696564000364657461696c004f000000026f776e657200070000006e6f64652d6200026f776e65725f61646472000f0000003139322e302e322e323a34343333001265706f636800040000000000000010736c6f7400691600000000",
+        "payload_json": {
+          "code": {
+            "$numberInt": "19"
+          },
+          "message": "slot 5737 belongs to node-b",
+          "write_outcome": "not_applied",
+          "detail": {
+            "owner": "node-b",
+            "owner_addr": "192.0.2.2:4433",
+            "epoch": {
+              "$numberLong": "4"
+            },
+            "slot": {
+              "$numberInt": "5737"
+            }
+          }
+        },
+        "fields": [
+          "code",
+          "message",
+          "detail",
+          "write_outcome"
+        ],
+        "vary": [],
+        "additive_fields": [],
+        "absent_fields": []
+      },
+      "refuse": {
+        "direction": "error",
+        "code": 4,
+        "name": "INVALID_ARGUMENT"
+      }
+    },
+    {
+      "name": "ring error: write_outcome on another code decodes",
+      "group": "ring",
+      "kind": "exchange",
+      "status": "frozen",
+      "notes": "The decoder takes write_outcome on any code, after detail, though a server writes it on UNAVAILABLE only: a later widening to another code is not a wire change. A driver ignores a member it has no use for on a code it does not branch on.",
+      "topology": "static",
+      "replay": false,
+      "request": {
+        "opcode": 220,
+        "opcode_name": "RING_KEYED",
+        "request_id_hex": "766563746f722d69642d7631000024fd",
+        "payload_hex": "0000000000000004000000000000000900001388011f4a2c9b7de300150000000000000001000000000000000100000000000000000000000000000000506164610000000000090204000000616461000001000200000009020400000041646100",
+        "allowed_fields": []
+      },
+      "response": {
+        "opcode": 162,
+        "opcode_name": "ERROR",
+        "request_id_hex": "766563746f722d69642d7631000024fd",
+        "payload_hex": "ae00000010636f64650013000000026d657373616765001c000000736c6f7420353733372062656c6f6e677320746f206e6f64652d62000364657461696c004f000000026f776e657200070000006e6f64652d6200026f776e65725f61646472000f0000003139322e302e322e323a34343333001265706f636800040000000000000010736c6f740069160000000277726974655f6f7574636f6d65000c0000006e6f745f6170706c6965640000",
+        "payload_json": {
+          "code": {
+            "$numberInt": "19"
+          },
+          "message": "slot 5737 belongs to node-b",
+          "detail": {
+            "owner": "node-b",
+            "owner_addr": "192.0.2.2:4433",
+            "epoch": {
+              "$numberLong": "4"
+            },
+            "slot": {
+              "$numberInt": "5737"
+            }
+          },
+          "write_outcome": "not_applied"
+        },
+        "fields": [
+          "code",
+          "message",
+          "detail",
+          "write_outcome"
+        ],
+        "vary": [],
+        "additive_fields": [],
+        "absent_fields": []
+      },
+      "error": {
+        "code": 19,
+        "name": "NOT_OWNER",
+        "write_outcome": "not_applied",
+        "message_contains": [
+          "node-b"
+        ]
+      }
+    },
+    {
+      "name": "ring keyed: a claim on a node that is stopping",
+      "group": "ring",
+      "kind": "exchange",
+      "status": "frozen",
+      "notes": "STOPPING (0x2C, exit 8) is decided before the write takes effect, for every write kind (a claim here, and as well an insert, a push or an increment): the node drains its copies before it exits and wrote nothing. A driver sends the same request again under the same request id until its deadline; the retry is answered by the node after its restart, or by the slot's new owner, and an operation that was applied answers deduped.",
+      "topology": "static",
+      "replay": false,
+      "request": {
+        "opcode": 220,
+        "opcode_name": "RING_KEYED",
+        "request_id_hex": "766563746f722d69642d7631000024ff",
+        "payload_hex": "0000000000000004000000000000000900001388061f4a2c9b7de30015000000000000000100000000000000010000000000000000000000000000000050616461000000050001000000000000000000000000000000000000000000000000",
+        "allowed_fields": []
+      },
+      "response": {
+        "opcode": 162,
+        "opcode_name": "ERROR",
+        "request_id_hex": "766563746f722d69642d7631000024ff",
+        "payload_hex": "9901000010636f6465002c000000026d657373616765007d0100006e6f6465206e6f64652d622069732073746f7070696e6720616e64206f7264657273206e6f206e657720777269746573207768696c652069747320636f70696573206361746368207570207769746820776861742069742068617320616c72656164792061636b6e6f776c6564676564202873746f705f647261696e5f6d732038303030292e205468697320617474656d707420776173206e6f74207772697474656e2e2053656e642074686520777269746520616761696e2077697468207468652073616d6520726571756573742069642c20776869636820697320736166653a206e6f64652d6220616e737765727320616761696e2061667465722069742072657374617274732c20616e642074686520636c7573746572206d6f7665732069747320736c6f747320746f20616e6f7468657220636f7079206f6e636520697420697320636f6d6d697474656420646f776e2e2052756e20276e6f6465732720746f20736565207768657265206e6f64652d62207374616e64730000",
+        "payload_json": {
+          "code": {
+            "$numberInt": "44"
+          },
+          "message": "node node-b is stopping and orders no new writes while its copies catch up with what it has already acknowledged (stop_drain_ms 8000). This attempt was not written. Send the write again with the same request id, which is safe: node-b answers again after it restarts, and the cluster moves its slots to another copy once it is committed down. Run 'nodes' to see where node-b stands"
+        },
+        "fields": [
+          "code",
+          "message",
+          "detail"
+        ],
+        "vary": [],
+        "additive_fields": [],
+        "absent_fields": []
+      },
+      "error": {
+        "code": 44,
+        "name": "STOPPING",
+        "message_contains": [
+          "stopping",
+          "same request id"
+        ]
+      }
+    },
+    {
+      "name": "ring admin: create_bucket that did not start",
+      "group": "ring",
+      "kind": "exchange",
+      "status": "frozen",
+      "notes": "write_outcome not_applied on a create_bucket: the first write of the create (the reverse-index document) was refused before it took a position, so nothing was stored and the same create can be sent again. This is the only step of a create that may say not_applied; the member is the last member of the error and only UNAVAILABLE carries it.",
+      "topology": "static",
+      "replay": false,
+      "request": {
+        "opcode": 221,
+        "opcode_name": "RING_ADMIN",
+        "request_id_hex": "766563746f722d69642d763100002501",
+        "payload_json": {
+          "cmd": "create_bucket",
+          "database": "app",
+          "name": "User",
+          "fields": [
+            {
+              "name": "Name",
+              "type": "string"
+            },
+            {
+              "name": "Purchases",
+              "type": "fifoStore"
+            }
+          ]
+        },
+        "payload_hex": "a200000002636d64000e0000006372656174655f6275636b657400026461746162617365000400000061707000026e616d6500050000005573657200046669656c6473005d00000003300025000000026e616d6500050000004e616d650002747970650007000000737472696e6700000331002d000000026e616d65000a000000507572636861736573000274797065000a0000006669666f53746f726500000000",
+        "allowed_fields": [
+          "cmd",
+          "database",
+          "name",
+          "bucket",
+          "rf",
+          "fields",
+          "aggregates",
+          "add",
+          "drop",
+          "slot",
+          "anyway",
+          "limit",
+          "cursor",
+          "confirm",
+          "expect_bucket_id",
+          "node_id",
+          "data_addr",
+          "witness",
+          "accept_loss",
+          "expect_seq",
+          "expect_drop_seq",
+          "roles",
+          "credential",
+          "enabled",
+          "role",
+          "db",
+          "key_id",
+          "to",
+          "durability"
+        ]
+      },
+      "response": {
+        "opcode": 162,
+        "opcode_name": "ERROR",
+        "request_id_hex": "766563746f722d69642d763100002501",
+        "payload_hex": "5301000010636f64650006000000026d657373616765001801000074686520726576657273652d696e64657820696e73657274206f66206275636b65742022557365722220696e20646174616261736520226170702220776173206e6f74206f726465726564206865726520626563617573652069747320706169722069732068656c643a20612068616e646f66662069732066696e697368696e672e2052756e2027637265617465206275636b6574205573657220696e20617070207b20e280a6207d2720616761696e206f6e636520746861742068617320656e6465643a206974206973207361666520746f207265706561742c20616e6420276e6f646573272073686f77732077686574686572206120636f707920746865207061697220776169747320666f7220697320646f776e000277726974655f6f7574636f6d65000c0000006e6f745f6170706c6965640000",
+        "payload_json": {
+          "code": {
+            "$numberInt": "6"
+          },
+          "message": "the reverse-index insert of bucket \"User\" in database \"app\" was not ordered here because its pair is held: a handoff is finishing. Run 'create bucket User in app { … }' again once that has ended: it is safe to repeat, and 'nodes' shows whether a copy the pair waits for is down",
+          "write_outcome": "not_applied"
+        },
+        "fields": [
+          "code",
+          "message",
+          "detail",
+          "write_outcome"
+        ],
+        "vary": [],
+        "additive_fields": [],
+        "absent_fields": []
+      },
+      "error": {
+        "code": 6,
+        "name": "UNAVAILABLE",
+        "write_outcome": "not_applied",
+        "message_contains": [
+          "create bucket User in app"
+        ]
+      }
+    },
+    {
+      "name": "ring admin: create_bucket unknown outcome",
+      "group": "ring",
+      "kind": "exchange",
+      "status": "frozen",
+      "notes": "write_outcome unknown on a create_bucket: the node cannot tell whether the write it just made took effect. Send the same create again; it is safe to repeat, because every step is a state check followed by a write.",
+      "topology": "static",
+      "replay": false,
+      "request": {
+        "opcode": 221,
+        "opcode_name": "RING_ADMIN",
+        "request_id_hex": "766563746f722d69642d763100002503",
+        "payload_json": {
+          "cmd": "create_bucket",
+          "database": "app",
+          "name": "User",
+          "fields": [
+            {
+              "name": "Name",
+              "type": "string"
+            },
+            {
+              "name": "Purchases",
+              "type": "fifoStore"
+            }
+          ]
+        },
+        "payload_hex": "a200000002636d64000e0000006372656174655f6275636b657400026461746162617365000400000061707000026e616d6500050000005573657200046669656c6473005d00000003300025000000026e616d6500050000004e616d650002747970650007000000737472696e6700000331002d000000026e616d65000a000000507572636861736573000274797065000a0000006669666f53746f726500000000",
+        "allowed_fields": [
+          "cmd",
+          "database",
+          "name",
+          "bucket",
+          "rf",
+          "fields",
+          "aggregates",
+          "add",
+          "drop",
+          "slot",
+          "anyway",
+          "limit",
+          "cursor",
+          "confirm",
+          "expect_bucket_id",
+          "node_id",
+          "data_addr",
+          "witness",
+          "accept_loss",
+          "expect_seq",
+          "expect_drop_seq",
+          "roles",
+          "credential",
+          "enabled",
+          "role",
+          "db",
+          "key_id",
+          "to",
+          "durability"
+        ]
+      },
+      "response": {
+        "opcode": 162,
+        "opcode_name": "ERROR",
+        "request_id_hex": "766563746f722d69642d763100002503",
+        "payload_hex": "cb00000010636f64650006000000026d657373616765009400000074686520726576657273652d696e64657820696e73657274206f66206275636b65742022557365722220696e2064617461626173652022617070222068617320616e20756e6b6e6f776e206f7574636f6d652e2052657472792027637265617465206275636b6574205573657220696e20617070207b20e280a6207d273a206974206973207361666520746f20726570656174000277726974655f6f7574636f6d650008000000756e6b6e6f776e0000",
+        "payload_json": {
+          "code": {
+            "$numberInt": "6"
+          },
+          "message": "the reverse-index insert of bucket \"User\" in database \"app\" has an unknown outcome. Retry 'create bucket User in app { … }': it is safe to repeat",
+          "write_outcome": "unknown"
+        },
+        "fields": [
+          "code",
+          "message",
+          "detail",
+          "write_outcome"
+        ],
+        "vary": [],
+        "additive_fields": [],
+        "absent_fields": []
+      },
+      "error": {
+        "code": 6,
+        "name": "UNAVAILABLE",
+        "write_outcome": "unknown",
+        "message_contains": [
+          "create bucket User in app"
+        ]
+      }
+    },
+    {
+      "name": "ring admin: create_bucket that partly ran",
+      "group": "ring",
+      "kind": "exchange",
+      "status": "frozen",
+      "notes": "write_outcome unknown on a create_bucket whose second write was refused: the reverse-index document of the first write is already stored, so the create has changed something and never says not_applied. Send the same create again and it finishes.",
+      "topology": "static",
+      "replay": false,
+      "request": {
+        "opcode": 221,
+        "opcode_name": "RING_ADMIN",
+        "request_id_hex": "766563746f722d69642d763100002505",
+        "payload_json": {
+          "cmd": "create_bucket",
+          "database": "app",
+          "name": "User",
+          "fields": [
+            {
+              "name": "Name",
+              "type": "string"
+            },
+            {
+              "name": "Purchases",
+              "type": "fifoStore"
+            }
+          ]
+        },
+        "payload_hex": "a200000002636d64000e0000006372656174655f6275636b657400026461746162617365000400000061707000026e616d6500050000005573657200046669656c6473005d00000003300025000000026e616d6500050000004e616d650002747970650007000000737472696e6700000331002d000000026e616d65000a000000507572636861736573000274797065000a0000006669666f53746f726500000000",
+        "allowed_fields": [
+          "cmd",
+          "database",
+          "name",
+          "bucket",
+          "rf",
+          "fields",
+          "aggregates",
+          "add",
+          "drop",
+          "slot",
+          "anyway",
+          "limit",
+          "cursor",
+          "confirm",
+          "expect_bucket_id",
+          "node_id",
+          "data_addr",
+          "witness",
+          "accept_loss",
+          "expect_seq",
+          "expect_drop_seq",
+          "roles",
+          "credential",
+          "enabled",
+          "role",
+          "db",
+          "key_id",
+          "to",
+          "durability"
+        ]
+      },
+      "response": {
+        "opcode": 162,
+        "opcode_name": "ERROR",
+        "request_id_hex": "766563746f722d69642d763100002505",
+        "payload_hex": "4d01000010636f64650006000000026d6573736167650016010000746865206465636c61726174696f6e20696e73657274206f66206275636b65742022557365722220696e20646174616261736520226170702220776173206e6f74206f726465726564206865726520626563617573652069747320706169722069732068656c643a20612068616e646f66662069732066696e697368696e672e2052756e2027637265617465206275636b6574205573657220696e20617070207b20e280a6207d2720616761696e206f6e636520746861742068617320656e6465643a206974206973207361666520746f207265706561742c20616e6420276e6f646573272073686f77732077686574686572206120636f707920746865207061697220776169747320666f7220697320646f776e000277726974655f6f7574636f6d650008000000756e6b6e6f776e0000",
+        "payload_json": {
+          "code": {
+            "$numberInt": "6"
+          },
+          "message": "the declaration insert of bucket \"User\" in database \"app\" was not ordered here because its pair is held: a handoff is finishing. Run 'create bucket User in app { … }' again once that has ended: it is safe to repeat, and 'nodes' shows whether a copy the pair waits for is down",
+          "write_outcome": "unknown"
+        },
+        "fields": [
+          "code",
+          "message",
+          "detail",
+          "write_outcome"
+        ],
+        "vary": [],
+        "additive_fields": [],
+        "absent_fields": []
+      },
+      "error": {
+        "code": 6,
+        "name": "UNAVAILABLE",
+        "write_outcome": "unknown",
+        "message_contains": [
+          "create bucket User in app"
+        ]
       }
     }
   ]
